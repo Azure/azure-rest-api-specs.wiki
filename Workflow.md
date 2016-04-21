@@ -12,7 +12,7 @@ When someone submit a PR on azure-rest-api, this triggers:
 
 ## Step two: merging the PR
 When the PR is merged:
- - This creates a *RestApi-master* branch on each SDK repository with the content of the generation. This generates only the files in the swagger_to_sdk.json file in each SDK repo. This does not consider the list of files effectively changed in the PR. 
+ - This creates a *RestApi-master* (*master* because it's where the branch is merged) branch on each SDK repository with the content of the generation. This generates only the files in the swagger_to_sdk.json file in each SDK repo. This does not consider the list of files effectively changed in the PR. 
  - Since this creates a new branch, this triggers Travis and the unittesting of the SDK. The Travis state is available in the initial (merged) PR as a comment.
  - This creates a PR in the SDK repo from this branch.
  - This asks a specific github user *AutorestCI* to have a fork of each SDK repo.
@@ -21,6 +21,7 @@ When the PR is merged:
 
 The current limitations are:
  - Having the PR merged in rest-api to launch the SDK unitesting makes me uncomfortable.
+ - The current workflow makes all PR push in *RestApi-master*.
  - The real content of the rest-api PR is not considered. We should be able (at least in step one) to generate the SDK for the files inside the PR only.
  - We wants the Travis status of the SDK inside the initial PR (not a comment, the real status). This requires a way for the SDK to communicate back to the rest-api repo. A bot is the best option right now, since this solves the credentials issue.
 
