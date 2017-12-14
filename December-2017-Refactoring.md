@@ -3,13 +3,19 @@
 
 Going in to new year, there are some refinements that we'd like to roll-out to the Azure REST API Specs repositories. Our goal with these changes is to eliminate confusion for folks who are contributing to and consuming the assets here.
 
+*[INSERT TABLE OF TIMELINES HERE]*
+
 ## Restoring `master`
+
+The changes described below are scheduled to be made on: **[Insert Date Here]**
 
 In a previous refactor of our repository, for reasons not needing to be discussed here, the `master` branch needed to stay in the older format. To accomodate this, we moved the default branch of our repositories to `current`. While it was necessary at the time, it has caused a lot of confusion. That requirement is no longer in place, and we'd like to eliminate some of the noise introduced by deviating from the Git norm of having the default branch be named `master`.
 
 To do this, we're going to merge the `current` and `master` branches, allowing people targeting either, to [fast-forward](https://git-scm.com/docs/git-merge/2.14.2#git-merge---ff-only) their changes. Once we've made the merge, we'll stop accepting contributions to `current`, and will update each of the open PRs targeting `current` to instead target `master`.
 
 ## Developing Swaggers in Private
+
+The changes described below are scheduled to be made on: **[Insert Date Here]**
 
 Today, we're pretty nonchalant about where we will accept contributions to Swagger documents. While that has lead to amazing flexibility for our contributors, it has muddied the waters between the public and private repositories. Our goal is to establish an easy and simple process which enables private development and review, until new features have been announced and we can publish the changes into the public branch.
 
@@ -32,4 +38,16 @@ All swaggers that are developed for the Azure SDKs, CLIs, and Modules, will be m
 
 ## Stable and Preview
 
-*Under construction*
+The changes described below are scheduled to be made on: **[Insert Date Here]**
+
+Today, we do not have a robust mechanism for differentiating to customers which Swaggers and API Versions should be considered available for general consumption and which should be considered preview quality. It has lead to a few incidents where Swaggers that were not yet ready get included in SDKs' code generation. The new structure should also allow for syndication of SDL preview builds. To address this, we're going to tweak the structure of the `specification` directory to include `stable` and `preview` directories for each RP. 
+
+e.g.
+
+  `https://github.com/Azure/azure-rest-api-specs/blob/current/specification/automation/resource-manager/Microsoft.Automation/2015-10-31/webhook.json`
+
+  would become:
+
+  `https://github.com/Azure/azure-rest-api-specs/blob/current/specification/automation/resource-manager/Microsoft.Automation/stable/2015-10-31/webhook.json`
+
+  When a Swagger is ready to be considered stable, a PR should be submitted by the service team **moving** the API-Version directory from the `preview` directory to the `stable` directory and modifying any tags in the `README.md` file associated with their service.
