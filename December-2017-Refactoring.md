@@ -5,9 +5,9 @@ Going in to new year, there are some refinements that we'd like to roll-out to t
 | Action                                              | Date of Change      | Complete |
 | --------------------------------------------------- |:-------------------:|:--------:|
 | Stop accepting PRs for the year                     | December 20th, 2017 | False    |
-| Restore default branch to `master`                  | December 21st, 2017 | False    |
-| Begin mirroring `master` between public and private | December 21st, 2017 | False    |
-| Preview & Stable branches added to the repository   | December 21st, 2017 | False    |
+| [Restore default branch to `master`](https://github.com/Azure/azure-rest-api-specs/wiki/December-2017-Refactoring#restoring-master)                  | December 21st, 2017 | False    |
+| [Begin mirroring `master` between public and private](https://github.com/Azure/azure-rest-api-specs/wiki/December-2017-Refactoring#developing-swaggers-in-private) | December 21st, 2017 | False    |
+| [Preview & Stable branches added to the repository](https://github.com/Azure/azure-rest-api-specs/wiki/December-2017-Refactoring#stable-and-preview)   | December 21st, 2017 | False    |
 
 ## Restoring `master`
 
