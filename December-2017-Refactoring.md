@@ -13,6 +13,10 @@ In a previous refactor of our repository, for reasons not needing to be discusse
 
 To do this, we're going to merge the `current` and `master` branches, allowing people targeting either, to [fast-forward](https://git-scm.com/docs/git-merge/2.14.2#git-merge---ff-only) their changes. Once we've made the merge, we'll stop accepting contributions to `current`, and will update each of the open PRs targeting `current` to instead target `master`.
 
+### Changes in Private `current` not yet in Public `current`
+
+While Git history is very different, the contents of the `current` branches between the public and private repositories are largely the same. However for the residual differences that do exist, we will work with the corresponding service teams on a base-by-case basis to migrate their changes to the new model as appropriate.
+
 ## Developing Swaggers in Private
 
 The changes described below are scheduled to be made on: **[Insert Date Here]**
