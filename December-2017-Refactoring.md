@@ -31,18 +31,21 @@ Today, we're pretty nonchalant about where we will accept contributions to Swagg
 
 Teams developing Swaggers in private will still be able/faciliated to do so from a private Fork, if that is the vector they choose.
 
-However, working out of a fork can require independent configuration of GitHub permissions and CI/CD systems. For some, that overhead is prohibitive or undesirable. To facilitate teams meeting this description, at their request, we will create branches in the private repository. With those branches present, they will be able to send PRs for internal development.
+However, working out of a fork can require independent configuration of GitHub permissions and CI/CD systems. For some, that overhead is prohibitive or undesirable. To facilitate teams meeting this description, at their request, we will create feature branches in the private repository. With those branches present, they will be able to send PRs for internal development and have control over merging.
 
 ### Doing Work in Private
 
-Once a branch is created in the private repository, teams are welcome to use it for active development of their Swagger. PRs against the branch that was created for you can come from individuals' forks and will not be subject to the review processes that are needed to get changes into the `master` branches.
+Once a feature branch is created in the private repository, teams are welcome to use it for active development of their Swagger. PRs against the feature branch that was created for you can come from individuals' forks and will not be subject to the ADX review processes that are needed to get changes into the `master` branches.
+
+### Ready to review your Swagger in the Private repo
+
+You can do the initial API\ARM review board from your feature branch to get early feedback. once you've addressed the feedback and completed developing your swagger, send a PR from your feature branch against the Master branch of the private repo. we will review that PR and Approve it however we will NOT be merging it. and when you ready to go Public with your feature you'll need to follow the steps in the next section.
 
 ### Making Private Changes Public
 
 All swaggers that are developed for the Azure SDKs, CLIs, and Modules, will be made public and maintained in the public eye. This commitment to the Open Source community and process is key to our success, and something we look to continue. Until Azure services have been announced, it makes sense to develop them in private, but there is a time for every Service where it must become public. When that time comes, the changes that have been made in the private repository must be sheparded into the public repository. There are multiple vectors for these changes:
 
-  1. *Completed Swaggers were developed in private and are now ready to be included in `master`:* When teams would like their work to be made public after it is complete, they will sumbit a PR to the `master` branch in the private repository. Once the relevant reviews have all been completed, and it would be ready to merge into the `master` branch, the team in charge of the Azure REST API Specs repository will pull the changes into the public repository. The PR will then be complete, and subsequently closed.
-  1. *Incomplete Swaggers can be moved into the public eye, further development will happen in the public repository:* Should a team have its product announced in the middle of development, the team in charge of the Azure REST API Specs repository will pull and push the changes from the private repository into the public repository. Future contributions should be made in the public repository, and when it is time to include those changes in `master` a PR can be opened in the public repository as usual.
+  1. *Completed Swaggers were developed in private and are now ready to be included in `master`:* When teams would like their work to be made public after it is complete, they will sumbit a PR to the `master` branch of the Public repository. if they have already reviewed and got a PR approved for their updates in the private repo then they should reference that PR, this way no further reviews will be required, given that the changes are identical in the two PRs.
 
 ## Stable and Preview
 
