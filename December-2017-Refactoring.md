@@ -17,9 +17,10 @@ In a previous refactor of our repository, for reasons not needing to be discusse
 
 To do this, we're going to merge the `current` and `master` branches, allowing people targeting either, to [fast-forward](https://git-scm.com/docs/git-merge/2.14.2#git-merge---ff-only) their changes. Once we've made the merge, we'll stop accepting contributions to `current`, and will update each of the open PRs targeting `current` to instead target `master`.
 
-### Changes in Private `current` not yet in Public `current`
+### What's happening to my Open PRs or Swaggers already checked into the Private Repo???
+- Open PRs: open PRs will be adjusted from our side to target the new branches in both the private and public repos.
+- Swaggers checked into Private Repo's "Current" branch: the current branch will NOT be deleted, when you're ready to go to public simple send a PR with your changes to the "master" branch of the public repo.
 
-While Git history is very different, the contents of the `current` branches between the public and private repositories are largely the same. However for the residual differences that do exist, we will work with the corresponding service teams on a base-by-case basis to migrate their changes to the new model as appropriate.
 
 ## Developing Swaggers in Private
 
