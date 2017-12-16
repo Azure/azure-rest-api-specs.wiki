@@ -4,14 +4,14 @@ Going in to new year, there are some refinements that we'd like to roll-out to t
 
 | Action                                              | Date of Change      | Complete |
 | --------------------------------------------------- |:-------------------:|:--------:|
-| Stop accepting PRs for the year                     | December 20th, 2017 | False    |
-| [Restore default branch to `master`](https://github.com/Azure/azure-rest-api-specs/wiki/December-2017-Refactoring#restoring-master)                  | December 21st, 2017 | False    |
-| [Begin mirroring `master` between public and private](https://github.com/Azure/azure-rest-api-specs/wiki/December-2017-Refactoring#developing-swaggers-in-private) | December 21st, 2017 | False    |
-| [Preview & Stable branches added to the repository](https://github.com/Azure/azure-rest-api-specs/wiki/December-2017-Refactoring#stable-and-preview)   | December 21st, 2017 | False    |
+| Stop merging PRs for the year                     | December 22nd, 2017 | False    |
+| [Restore default branch to `master`](https://github.com/Azure/azure-rest-api-specs/wiki/December-2017-Refactoring#restoring-master)                  | December 27th, 2017 | False    |
+| [Begin mirroring `master` between public and private](https://github.com/Azure/azure-rest-api-specs/wiki/December-2017-Refactoring#developing-swaggers-in-private) | December 27th, 2017 | False    |
+| [Preview & Stable branches added to the repository](https://github.com/Azure/azure-rest-api-specs/wiki/December-2017-Refactoring#stable-and-preview)   | December 27th, 2017 | False    |
 
 ## Restoring `master`
 
-The changes described below are scheduled to be made on: **December 21st, 2017**
+The changes described below are scheduled to be made on: **December 27th, 2017**
 
 In a previous refactor of our repository, for reasons not needing to be discussed here, the `master` branch needed to stay in the older format. To accomodate this, we moved the default branch of our repositories to `current`. While it was necessary at the time, it has caused a lot of confusion. That requirement is no longer in place, and we'd like to eliminate some of the noise introduced by deviating from the Git norm of having the default branch be named `master`.
 
@@ -23,7 +23,7 @@ While Git history is very different, the contents of the `current` branches betw
 
 ## Developing Swaggers in Private
 
-The changes described below are scheduled to be made on: **December 21st, 2017**
+The changes described below are scheduled to be made on: **December 27th, 2017**
 
 As of the date mentioned above we will no longer allow changes to be merged into the default branch of the private repo. as this has caused stale data to be buried in the private repo and in some cases accidental slippage of data into the public repos especially with specs for services maintained by multiple contributors.
 
@@ -51,7 +51,7 @@ When teams would like their work to be made public after it is complete, they wi
 
 ## Stable and Preview
 
-The changes described below are scheduled to be made on: **December 21st, 2017**
+The changes described below are scheduled to be made on: **December 27th, 2017**
 
 Today, we do not have unified mechanism for differentiating to customers between Preview Swagger and Stable swaggers.
 
