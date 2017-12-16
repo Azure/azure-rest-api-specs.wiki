@@ -13,9 +13,7 @@ Going in to new year, there are some refinements that we'd like to roll-out to t
 
 The changes described below are scheduled to be made on: **December 28th, 2017**
 
-In a previous refactor of our repository, for reasons not needing to be discussed here, the `master` branch needed to stay in the older format. To accomodate this, we moved the default branch of our repositories to `current`. While it was necessary at the time, it has caused a lot of confusion. That requirement is no longer in place, and we'd like to eliminate some of the noise introduced by deviating from the Git norm of having the default branch be named `master`.
-
-To do this, we're going to merge the `current` and `master` branches, allowing people targeting either, to [fast-forward](https://git-scm.com/docs/git-merge/2.14.2#git-merge---ff-only) their changes. Once we've made the merge, we'll stop accepting contributions to `current`, and will update each of the open PRs targeting `current` to instead target `master`.
+Following GitHub best practices we're restoring the name of the default branch to "master" from "current".
 
 ## What's happening to my Open PRs or Swaggers already checked into the Private Repo???
 - Open PRs: open PRs will be adjusted from our side to target the new branches in both the private and public repos.
