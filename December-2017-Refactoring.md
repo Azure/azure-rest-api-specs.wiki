@@ -27,23 +27,25 @@ The changes described below are scheduled to be made on: **December 21st, 2017**
 
 As of the date mentioned above we will no longer allow changes to be merged into the default branch of the private repo. as this has caused stale data to be buried in the private repo and in some cases accidental slippage of data into the public repos especially with specs for services maintained by multiple contributors.
 
-### Branch Creation
-
-Teams developing Swaggers in private will still be able/faciliated to do so from a private Fork, if that is the vector they choose.
-
-However, working out of a fork can require independent configuration of GitHub permissions and CI/CD systems. For some, that overhead is prohibitive or undesirable. To facilitate teams meeting this description, at their request, we will create feature branches in the private repository. With those branches present, they will be able to send PRs for internal development and have control over merging.
-
 ### Doing Work in Private
 
-Once a feature branch is created in the private repository, teams are welcome to use it for active development of their Swagger. PRs against the feature branch that was created for you can come from individuals' forks and will not be subject to the ADX review processes that are needed to get changes into the `master` branches.
+There are two supported modes of swagger authoring:
+
+1. Forks: Teams developing Swaggers in private will still be able/faciliated to do so from a private Fork, if that is the vector they choose. however the validation suite running in our repos branches would not be available by default.
+
+2. Feature Branches: for teams working in a group on authoring swagger creating feature branches and collaborating on them might be the best approach. at their request to the ADX Swagger Reviewers <adxsr@microsoft.com> alias, we will create specific feature branches in the private repository and empower them to merge their Dev PRs on these branches. PRs against the feature branch that was created for you can come from individuals' forks and will not be subject to the ADX review processes that are needed to get changes into the `master` branches. The CI validation tools will be available automatically which will help the teams fix their validation errors in advance before the final review.
 
 ### Ready to review your Swagger in the Private repo
 
-You can do the initial API\ARM review board from your feature branch to get early feedback. once you've addressed the feedback and completed developing your swagger, send a PR from your feature branch against the Master branch of the private repo. we will review that PR and Approve it however we will NOT be merging it. and when you ready to go Public with your feature you'll need to follow the steps in the next section.
+there are two stages of reviews depending on the state of your spec:
+
+1. Initial ARM\API board review: since this is in early stages you can do this review from your fork or feature branch.
+
+2. once you've addressed the initial feedback and completed developing your swagger, send a PR from your feature branch against the Master branch of the private repo. ADX and ARM team we will review that PR and Approve it however we will NOT be merging it and when you ready to go Public with your feature you'll need to follow the steps in the next section.
 
 ### Making Private Changes Public
 
-There is a time for every Service where it must become public. When that time comes, the changes that have been made in the private repository must be sheparded into the public repository. 
+There is a time for every Service where it must become public. When that time comes, the changes that have been made in the private repository must be shepared into the public repository. 
 
 When teams would like their work to be made public after it is complete, they will sumbit a PR to the `master` branch of the Public repository. if they have already reviewed and got a PR approved for their updates in the private repo then they should reference that PR, this way no further reviews will be required, given that the changes are identical in the two PRs.
 
@@ -53,9 +55,9 @@ The changes described below are scheduled to be made on: **December 21st, 2017**
 
 Today, we do not have unified mechanism for differentiating to customers between Preview Swagger and Stable swaggers.
 
-* Stable Swagger: a swagger that completely and accurately describes a specific Stable API version. A stable API version is subject to Azure’s versioning and breaking change rules and any change on this API version which will have impact of the swagger should not violate Azure’s versioning and breaking change guidelines. 
+* **Stable Swagger:** a swagger that completely and accurately describes a specific Stable API version. A stable API version is subject to Azure’s versioning and breaking change rules and any change on this API version which will have impact of the swagger should not violate Azure’s versioning and breaking change guidelines. 
 
-* Preview Swagger: a swagger that accurately describes a specific Preview or Stable API version. Breaking changes or deletion of such a swagger are acceptable. 
+* **Preview Swagger:** a swagger that accurately describes a specific Preview or Stable API version. Breaking changes or deletion of such a swagger are acceptable. 
 
 To address this, we're going to tweak the structure of the `specification` directory to include `stable` and `preview` directories for each RP. 
 
