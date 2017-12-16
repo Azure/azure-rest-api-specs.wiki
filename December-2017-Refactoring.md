@@ -25,7 +25,7 @@ While Git history is very different, the contents of the `current` branches betw
 
 The changes described below are scheduled to be made on: **December 21st, 2017**
 
-Today, we're pretty nonchalant about where we will accept contributions to Swagger documents. While that has lead to amazing flexibility for our contributors, it has muddied the waters between the public and private repositories. Our goal is to establish an easy and simple process which enables private development and review, until new features have been announced and we can publish the changes into the public branch.
+As of the date mentioned above we will no longer allow changes to be merged into the default branch of the private repo. as this has caused stale data to be buried in the private repo and in some cases accidental slippage of data into the public repos especially with specs for services maintained by multiple contributors.
 
 ### Branch Creation
 
