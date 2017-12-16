@@ -51,7 +51,11 @@ When teams would like their work to be made public after it is complete, they wi
 
 The changes described below are scheduled to be made on: **December 21st, 2017**
 
-Today, we do not have a robust mechanism for differentiating to customers which Swaggers and API Versions should be considered available for general consumption and which should be considered preview quality. It has lead to a few incidents where Swaggers that were not yet ready get included in SDKs' code generation. The new structure should also allow for syndication of SDL preview builds. To address this, we're going to tweak the structure of the `specification` directory to include `stable` and `preview` directories for each RP. 
+Today, we do not have unified mechanism for differentiating to customers between Preview Swagger and Stable swaggers.
+    1. Stable Swagger: a swagger that completely and accurately describes a specific Stable API version. A stable API version is subject to Azure’s versioning and breaking change rules and any change on this API version which will have impact of the swagger should not violate Azure’s versioning and breaking change guidelines. 
+    2. Preview Swagger: a swagger that accurately describes a specific Preview or Stable API version. Breaking changes or deletion of such a swagger are acceptable. 
+
+To address this, we're going to tweak the structure of the `specification` directory to include `stable` and `preview` directories for each RP. 
 
 e.g.
 
