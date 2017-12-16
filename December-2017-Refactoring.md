@@ -43,9 +43,9 @@ You can do the initial API\ARM review board from your feature branch to get earl
 
 ### Making Private Changes Public
 
-All swaggers that are developed for the Azure SDKs, CLIs, and Modules, will be made public and maintained in the public eye. This commitment to the Open Source community and process is key to our success, and something we look to continue. Until Azure services have been announced, it makes sense to develop them in private, but there is a time for every Service where it must become public. When that time comes, the changes that have been made in the private repository must be sheparded into the public repository. There are multiple vectors for these changes:
+There is a time for every Service where it must become public. When that time comes, the changes that have been made in the private repository must be sheparded into the public repository. 
 
-  1. *Completed Swaggers were developed in private and are now ready to be included in `master`:* When teams would like their work to be made public after it is complete, they will sumbit a PR to the `master` branch of the Public repository. if they have already reviewed and got a PR approved for their updates in the private repo then they should reference that PR, this way no further reviews will be required, given that the changes are identical in the two PRs.
+When teams would like their work to be made public after it is complete, they will sumbit a PR to the `master` branch of the Public repository. if they have already reviewed and got a PR approved for their updates in the private repo then they should reference that PR, this way no further reviews will be required, given that the changes are identical in the two PRs.
 
 ## Stable and Preview
 
