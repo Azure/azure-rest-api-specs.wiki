@@ -2,12 +2,14 @@
 
 Going in to new year, there are some refinements that we'd like to roll-out to the Azure REST API Specs repositories. Our goal with these changes is to eliminate confusion for folks who are contributing to and consuming the assets here.
 
+If you have any trouble or questions, please contact: @marstr
+
 | Action                                              | Date of Change      | Complete |
 | --------------------------------------------------- |:-------------------:|:--------:|
 | Stop merging PRs for the year                     | December 22nd, 2017 | False    |
 | [Restore default branch to `master`](https://github.com/Azure/azure-rest-api-specs/wiki/December-2017-Refactoring#restoring-master)                  | December 28th, 2017 | False    |
 | [Begin mirroring `master` between public and private](https://github.com/Azure/azure-rest-api-specs/wiki/December-2017-Refactoring#developing-swaggers-in-private) | December 28th, 2017 | False    |
-| [Preview & Stable branches added to the repository](https://github.com/Azure/azure-rest-api-specs/wiki/December-2017-Refactoring#stable-and-preview)   | December 28th, 2017 | False    |
+| [Preview & Stable directories added to the repository](https://github.com/Azure/azure-rest-api-specs/wiki/December-2017-Refactoring#stable-and-preview)   | December 28th, 2017 | False    |
 
 ## Restoring `master`
 
@@ -15,9 +17,9 @@ The changes described below are scheduled to be made on: **December 28th, 2017**
 
 Following GitHub best practices we're restoring the name of the default branch to "master" from "current".
 
-## What's happening to my Open PRs or Swaggers already checked into the Private Repo???
+## What's happening to my Open PRs or Swaggers already checked into the Private Repo?
 - Open PRs: open PRs will be adjusted from our side to target the new branches in both the private and public repos.
-- Swaggers checked into Private Repo's "Current" branch: the current branch will NOT be deleted, when you're ready to go to public simple send a PR with your changes to the "master" branch of the public repo.
+- Swaggers checked into Private Repo's `current` branch: the contents of the `current` branch will be archived. If there changes that need to be made public, please send a PR to `master`.
 
 
 ## Developing Swaggers in Private
@@ -44,9 +46,13 @@ there are two stages of reviews depending on the state of your spec:
 
 ### Making Private Changes Public
 
-There is a time for every Service where it must become public. When that time comes, the changes that have been made in the private repository must be shepared into the public repository. 
+There is a time for every Service where it must become public. When that time comes, the changes that have been made in the private repository must be shepherded into the public repository. 
 
-When teams would like their work to be made public after it is complete, they will sumbit a PR to the `master` branch of the Public repository. if they have already reviewed and got a PR approved for their updates in the private repo then they should reference that PR, this way no further reviews will be required, given that the changes are identical in the two PRs.
+When teams would like their work to be made public after it is complete, they will submit a PR to the `master` branch of the Public repository. 
+
+If they have already reviewed and got a PR approved for their updates in the private repo then they should reference that PR, this way no further reviews will be required, given that the changes are identical in the two PRs.
+
+If the changes have not yet been reviewed but your work may be made public, we can help transfer your branch to the public repository. Review will be done in the open, as per the normal process.
 
 ## Stable and Preview
 
