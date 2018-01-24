@@ -1,3 +1,8 @@
+> **Note:** Additional documentation specific to Azure employees can be found at https://github.com/Azure/azure-rest-api-specs-pr/wiki
+## Overview
+
+This repository (Azure/azure-rest-api-specs) is the canonical source for [Open API Specs (e.g. Swagger)](https://swagger.io) reflecting Azure services. This wiki attempts to document answers to frequently asked questions and commonly held concerns.
+
 ## Directory Structure
 
 The structure of the directory should strictly follow these rules:
