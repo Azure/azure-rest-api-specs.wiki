@@ -1,3 +1,5 @@
+## Status
+- [Announcements](https://github.com/Azure/azure-rest-api-specs/wiki/Announcements)
 ## Related Repositories
 - [Private Specs](https://github.com/Azure/azure-rest-api-specs-pr)
 - [AutoRest](https://github.com/Azure/autorest)
