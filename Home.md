@@ -3,6 +3,19 @@
 
 This repository (Azure/azure-rest-api-specs) is the canonical source for [Open API Specs (e.g. Swagger)](https://swagger.io) reflecting Azure services. This wiki attempts to document answers to frequently asked questions and commonly held concerns.
 
+## Related Projects
+
+The Open API Specs that are found in this repository may be used for whichever purposes you find useful, with whichever tools you find helpful. The best way to take advantage of these documents is to use the AutoRest generated libraries in an ever-expanding number of languages and environment. Below, you can find an abbreviated list of Azure repositories which are useful when attempting to use Azure services:
+
+- AutoRest (https://github.com/Azure/autorest)
+- Azure CLI (https://github.com/Azure/azure-cli)
+- Azure PowerShell (https://github.com/Azure/azure-powershell)
+- Azure SDK for Go (https://github.com/Azure/azure-sdk-for-go)
+- Azure SDK for Java (https://github.com/Azure/azure-sdk-for-java)
+- Azure SDK for .NET (https://github.com/Azure/azure-sdk-for-net)
+- Azure SDK for Node (https://github.com/Azure/azure-sdk-for-node)
+- Azure SDK for Python (https://github.com/Azure/azure-sdk-for-python)
+
 ## Directory Structure
 
 The structure of the directory should strictly follow these rules:
