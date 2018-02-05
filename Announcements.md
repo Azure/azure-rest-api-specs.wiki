@@ -1,3 +1,7 @@
+# February 5th, 2018 12:12 PM PST
+## Scream Test
+As announced below, we are in the middle of a scream test, where the `current` branch is deleted. If you encounter any trouble, please reach out to @marstr or @salameer.
+ 
 # January 24th, 2018 1:29 PM PST
 ## Action Required
 
