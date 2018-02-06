@@ -1,1 +1,2 @@
-OData spec link http://docs.oasis-open.org/odata/odata/v4.0/errata02/os/complete/part1-protocol/odata-v4.0-errata02-os-part1-protocol-complete.html#_Toc406398308
+- **OData spec link** http://docs.oasis-open.org/odata/odata/v4.0/errata02/os/complete/part1-protocol/odata-v4.0-errata02-os-part1-protocol-complete.html#_Toc406398308
+- *8Understanding the importance of "type" keyword while defining model types in the swagger specification** https://stackoverflow.com/questions/47374980/schema-object-without-a-type-attribute-in-swagger-2-0
