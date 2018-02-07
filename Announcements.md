@@ -1,3 +1,8 @@
+# February 7th, 2018 10:43 a.m.
+## `current` Deleted
+
+In accordance with our plan, and after a successful scream test, we've deleted the `current` branch from this repository.
+
 # February 5th, 2018 12:12 PM PST
 ## Scream Test
 As announced below, we are in the middle of a scream test, where the `current` branch is deleted. If you encounter any trouble, please reach out to @marstr or @salameer.
