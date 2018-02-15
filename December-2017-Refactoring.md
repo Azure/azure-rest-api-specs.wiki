@@ -6,10 +6,10 @@ If you have any trouble or questions, please contact: @marstr
 
 | Action                                              | Date of Change      | Complete |
 | --------------------------------------------------- |:-------------------:|:--------:|
-| Stop merging PRs for the year                     | December 22nd, 2017 | False    |
-| [Restore default branch to `master`](https://github.com/Azure/azure-rest-api-specs/wiki/December-2017-Refactoring#restoring-master)                  | December 28th, 2017 | False    |
-| [Begin mirroring `master` between public and private](https://github.com/Azure/azure-rest-api-specs/wiki/December-2017-Refactoring#developing-swaggers-in-private) | December 28th, 2017 | False    |
-| [Preview & Stable directories added to the repository](https://github.com/Azure/azure-rest-api-specs/wiki/December-2017-Refactoring#stable-and-preview)   | December 28th, 2017 | False    |
+| Stop merging PRs for the year                     | December 22nd, 2017 | True    |
+| [Restore default branch to `master`](https://github.com/Azure/azure-rest-api-specs/wiki/December-2017-Refactoring#restoring-master)                  | December 28th, 2017 | True    |
+| [Begin mirroring `master` between public and private](https://github.com/Azure/azure-rest-api-specs/wiki/December-2017-Refactoring#developing-swaggers-in-private) | December 28th, 2017 | True    |
+| [Preview & Stable directories added to the repository](https://github.com/Azure/azure-rest-api-specs/wiki/December-2017-Refactoring#stable-and-preview)   | December 28th, 2017 | True    |
 
 ## Restoring `master`
 
