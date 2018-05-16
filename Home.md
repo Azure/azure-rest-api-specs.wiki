@@ -3,6 +3,12 @@
 
 This repository (Azure/azure-rest-api-specs) is the canonical source for [Open API Specs (e.g. Swagger)](https://swagger.io) reflecting Azure services. This wiki attempts to document answers to frequently asked questions and commonly held concerns.
 
+## Branch Strategy
+
+As a Microsoft employee and contributor to an Azure REST API Spec, you're welcome to create/push to branches in this repository. To register as a contributor please join the following GitHub team: [azure-rest-api-writers](https://repos.opensource.microsoft.com/azure/teams/azure-rest-api-writers). PRs to branches you create will not automatically be reviewed by the Swagger Review team.
+
+A handful of branches are protected, and require special authorization for push operations. `master` in the public repository may only be merged to by Swagger Reviewers, and the `master` branch in the private repository may never be merged to. If you feel your branch needs to be protected, reach out to adxsr@microsoft.com to have the appropriate permissions applied.
+
 ## Related Projects
 
 The Open API Specs that are found in this repository may be used for whichever purposes you find useful, with whichever tools you find helpful. The best way to take advantage of these documents is to use the AutoRest generated libraries in an ever-expanding number of languages and environment. Below, you can find an abbreviated list of Azure repositories which are useful when attempting to use Azure services:
