@@ -1,3 +1,7 @@
+# November 7th, 2018
+
+MSFT employees can try out our new experience at [OpenAPI Hub](https://aka.ms/openapihub) - one location for using our validation tools and finding your workflow.
+
 # February 7th, 2018 10:43 a.m.
 ## `current` Deleted
 
