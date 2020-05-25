@@ -7,11 +7,11 @@ This page is intended to answer questions frequently asked during Azure Swagger 
 5. [If need further help, who can we contact?](#contact)
 
 ## How to onboard PR review Process?<a name="Onboard"></a>
-If you are new to Swagger/OpenAPI, you can refer to this [document](https://dev.azure.com/azure-sdk/internal/_wiki/wikis/internal.wiki/80/Getting-started-with-OpenAPI-specifications)
+If you are new to Swagger/OpenAPI, you can refer to this [https://aka.ms/StartWithOpenAPISpecs](https://aka.ms/StartWithOpenAPISpecs) for everything about OpenAPI Specification (aka. Swagger), and refer to [https://aka.ms/ContributeToSwagger](https://aka.ms/ContributeToSwagger) for RP Scenarios to contribute to swagger, including description to [public repository vs. private repository](https://dev.azure.com/azure-sdk/internal/_wiki/wikis/internal.wiki/205/RP-Scenarios-to-Contribute-to-Swagger?anchor=**public-repository-vs.-private-repository**).
 
-If you are new to Swagger PR review process, you can refer to this [flowchart](https://dev.azure.com/azure-sdk/internal/_wiki/wikis/internal.wiki/212/Swagger-PR-Review)
+If you are new to Swagger PR review process, you can refer to [https://aka.ms/SwaggerPRReview](https://aka.ms/SwaggerPRReview)
 
-You can refer to this [document](https://dev.azure.com/azure-sdk/internal/_wiki/wikis/internal.wiki/49/Request-Access-to-Azure-SDK-repos) to get read permission to submit PR.
+You can refer to this [wiki](https://dev.azure.com/azure-sdk/internal/_wiki/wikis/internal.wiki/49/Request-Access-to-Azure-SDK-repos) to get read permission to submit PR.
 
 ## How to fix validation failure?<a name="validation"></a>
 | Validation | Description | How to fix |
