@@ -4,7 +4,9 @@ This page is intended to answer questions frequently asked during Azure Swagger 
 2. [How to fix validation failure?](#validation)
 3. [How to generate SDK from Swagger?](#SDK)
 4. [How to generate document](#doc)
+5. [What REST API reviews are necessary for Azure?](#reviews)
 5. [If need further help, who can we contact?](#contact)
+
 
 ## How to onboard PR review Process?<a name="Onboard"></a>
 If you are new to Swagger/OpenAPI, you can refer to this [https://aka.ms/StartWithOpenAPISpecs](https://aka.ms/StartWithOpenAPISpecs) for everything about OpenAPI Specification (aka. Swagger), and refer to [https://aka.ms/ContributeToSwagger](https://aka.ms/ContributeToSwagger) for RP Scenarios to contribute to swagger, including description to [public repository vs. private repository](https://dev.azure.com/azure-sdk/internal/_wiki/wikis/internal.wiki/205/RP-Scenarios-to-Contribute-to-Swagger?anchor=**public-repository-vs.-private-repository**).
@@ -34,6 +36,9 @@ If you are working in the private repository, please refer to this [document](ht
 
 ## How to generate Document from Swagger?<a name="doc"></a>
 Refer to [document](https://dev.azure.com/azure-sdk/internal/_wiki/wikis/internal.wiki/79/Generation-of-docs-on-docs.microsoft.com)
+
+## What REST API Reviews are necessary?<a name="reviews"></a>
+Refer to the [Azure SDK Wiki](https://dev.azure.com/azure-sdk/internal/_wiki/wikis/internal.wiki/271/Azure-REST-API-Reviews) for more information on the Azure REST API Review Board.
 
 ## If need further help, who can we contact?<a name="contact"></a>
 If any other help need, Please send a mail to vscswagger@microsoft.com
