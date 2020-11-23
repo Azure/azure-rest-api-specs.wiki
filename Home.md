@@ -86,6 +86,8 @@ The structure should appear like so:
 |    |    |        \---preview
 |    |    |          +---2017-02-27-preview
 |    |    |          |   \---examples
+|    |    |          +---2017-02-27-preview.1
+|    |    |          |   \---examples
 |    |    |          +---2017-04-24-preview
 |    |    |          |    \---examples
 ```
