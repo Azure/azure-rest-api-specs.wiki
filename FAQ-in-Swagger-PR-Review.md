@@ -3,9 +3,10 @@ This page is intended to answer questions frequently asked during Azure Swagger 
 1. [I am new to Swagger/OpenAPI, How should I start?](#Onboard)
 2. [How to fix validation failure?](#validation)
 3. [How to generate SDK from Swagger?](#SDK)
-4. [How to generate document](#doc)
-5. [What REST API reviews are necessary for Azure?](#reviews)
-5. [If need further help, who can we contact?](#contact)
+4. [How to generate document?](#doc)
+5. [How to generate examples?](#examplesgenerator)
+6. [What REST API reviews are necessary for Azure?](#reviews)
+7. [If need further help, who can we contact?](#contact)
 
 
 ## How to onboard PR review Process?<a name="Onboard"></a>
@@ -33,9 +34,11 @@ If you are working in the public repository,SDK generation is triggered as soon 
 
 If you are working in the private repository, please refer to this [document](https://dev.azure.com/azure-sdk/internal/_wiki/wikis/internal.wiki/81/Management-Plane-SDK-generation) to manually generate SDKs of different languages, including Python, Java, Go, C#, Js etc.
 
-
 ## How to generate Document from Swagger?<a name="doc"></a>
 Refer to [document](https://dev.azure.com/azure-sdk/internal/_wiki/wikis/internal.wiki/79/Generation-of-docs-on-docs.microsoft.com)
+
+## How to generate examples from Swagger?<a name="examplesgenerator"></a>
+Refer to [Operation-Example-Generation](https://dev.azure.com/azure-sdk/internal/_wiki/wikis/internal.wiki/393/Operation-Example-Generation)
 
 ## What REST API Reviews are necessary?<a name="reviews"></a>
 Refer to the [Azure SDK Wiki](https://dev.azure.com/azure-sdk/internal/_wiki/wikis/internal.wiki/271/Azure-REST-API-Reviews) for more information on the Azure REST API Review Board.
