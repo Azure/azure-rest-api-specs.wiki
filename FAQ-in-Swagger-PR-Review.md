@@ -14,7 +14,7 @@ If you are new to Swagger/OpenAPI, you can refer to this [https://aka.ms/StartWi
 
 If you are new to Swagger PR review process, you can refer to [https://aka.ms/SwaggerPRReview](https://aka.ms/SwaggerPRReview)
 
-You can refer to this [wiki](https://dev.azure.com/azure-sdk/internal/_wiki/wikis/internal.wiki/49/Request-Access-to-Azure-SDK-repos) to get read permission to submit PR.
+You can refer to this [wiki](https://dev.azure.com/azure-sdk/internal/_wiki/wikis/internal.wiki/202/Overall-Process-of-Management-Plane-SDK-Onboarding) to get permission to submit PR.
 
 ## How to fix validation failure?<a name="validation"></a>
 | Validation | Description | How to fix |
