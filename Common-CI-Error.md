@@ -9,4 +9,4 @@ When one tag includes two or more files and each file define model with same nam
 ## How to fix it
 1. If the definition is common definition like `ErrorResponse`, please [use common reference directly](https://github.com/Azure/azure-rest-api-specs/blob/48c0c2036efcf0ccae7c0592a597699aac75ec4d/specification/alertsmanagement/resource-manager/Microsoft.AlertsManagement/preview/2021-07-22-preview/PrometheusRuleGroups.json#L55).
 2. Extract common definition in another file, then refer to it in original file.
-3. If you do need to use different definitions, rename the model names such as add a prefix to avoid duplicate schema issue.
+3. If you do need to use different definitions, rename the model names such as add a prefix to avoid duplicated schema issue.
