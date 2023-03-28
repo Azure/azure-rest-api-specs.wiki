@@ -20,9 +20,7 @@ The Open API Specs that are found in this repository may be used for whichever p
 - Azure SDK for Java (https://github.com/Azure/azure-sdk-for-java)
 - Azure SDK for JavaScript (https://github.com/Azure/azure-sdk-for-js)
 - Azure SDK for .NET (https://github.com/Azure/azure-sdk-for-net)
-- Azure SDK for PHP (https://github.com/Azure/azure-sdk-for-php)
 - Azure SDK for Python (https://github.com/Azure/azure-sdk-for-python)
-- Azure SDK for Ruby (https://github.com/Azure/azure-sdk-for-ruby)
 
 ## Directory Structure
 
