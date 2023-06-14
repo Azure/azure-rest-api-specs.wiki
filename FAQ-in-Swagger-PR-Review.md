@@ -1,3 +1,6 @@
+> :warning: **DEPRECATION NOTICE**  
+The contents of this page have been mostly subsumed by https://aka.ms/specprreview
+
 This page is intended to answer questions frequently asked during Azure Swagger PR review.
 
 1. [I am new to Swagger/OpenAPI, How should I start?](#Onboard)
