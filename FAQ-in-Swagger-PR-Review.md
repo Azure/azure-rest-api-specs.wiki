@@ -1,5 +1,5 @@
-> :warning: **DEPRECATION NOTICE**  
-The contents of this page have been mostly subsumed by https://aka.ms/specprreview
+> :warning: **DEPRECATION NOTICE** :warning:  
+As of 6/14/2023, the contents of this page have been mostly subsumed by https://aka.ms/specprreview
 
 This page is intended to answer questions frequently asked during Azure Swagger PR review.
 
