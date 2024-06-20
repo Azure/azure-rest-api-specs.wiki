@@ -1,5 +1,3 @@
-Meta-Wiki for the Wiki itself
-
 ## Editing
 
 The wiki can be edited using the GitHub UI (click "Edit" or "New Page"), or by cloning and pushing changes directly.  Unfortunately there is no way to make a Pull Request to the wiki repo.
