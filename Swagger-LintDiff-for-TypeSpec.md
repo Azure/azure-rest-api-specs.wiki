@@ -18,6 +18,16 @@ Data-plane specs can suppress violations of this rule, since it only exists for 
 ## `EvenSegmentedPathForPutOperation`
 If `EvenSegmentedPathForPutOperation` is failing for OpenAPI generated from TypeSpec using `@singleton` (OpenAPI path ends with `/default`), we believe this is a false positive: https://github.com/Azure/azure-openapi-validator/issues/646
 
+## `IntegerTypeMustHaveFormat`
+Data-plane specs can suppress violations of this rule, since it only exists for the benefit of SDKs generated from swagger, and data-plane SDKs are generated directly from TypeSpec.  Resource-manager specs should **not** suppress violations of this rule, since resource-manager SDKs are generated from OpenAPI, and rely on these errors being fixed.
+
+## `PatchBodyParameterSchema`
+The root cause is a bug in typespec-azure:
+
+https://github.com/Azure/typespec-azure/issues/383.
+
+Please see the issue above for the suggested workaround and apply it directly to the spec TypeSpec sources.  The LintDiff error should **not** be ignored or suppressed.
+
 ## `PatchPropertiesCorrespondToPutProperties`
 We believe this is a false positive: https://github.com/Azure/azure-openapi-validator/issues/642
 
@@ -35,8 +45,13 @@ The recommended workaround is to add `use-read-only-status-schema: true` to your
 ## `RequestBodyMustExistForPutPatch`
 We believe this is a false positive: https://github.com/Azure/azure-openapi-validator/issues/641
 
-## `IntegerTypeMustHaveFormat`
-Data-plane specs can suppress violations of this rule, since it only exists for the benefit of SDKs generated from swagger, and data-plane SDKs are generated directly from TypeSpec.  Resource-manager specs should **not** suppress violations of this rule, since resource-manager SDKs are generated from OpenAPI, and rely on these errors being fixed.
+## `ResourceNameRestriction`
+Whether `ResourceNameRestriction` should be applied to enums is an open question:
+
+https://github.com/Azure/azure-openapi-validator/issues/501
+https://github.com/Azure/azure-openapi-validator/pull/714
+
+Until this is resolved, suppress the errors and discuss with your ARM reviewer.
 
 ## `XmsEnumValidation`
 TypeSpec using `OAuth2Auth` may generate the following OpenAPI:
@@ -55,18 +70,3 @@ Which causes error `XmsEnumValidation`.  The recommended workaround is to add `o
 
 ## `XmsPageableForListCalls`
 If `XmsPageableForListCalls` are failing for OpenAPI generated from TypeSpec using `@singleton` (OpenAPI path ends with `/default`), we believe this is a false positive: https://github.com/Azure/azure-openapi-validator/issues/646
-
-## `ResourceNameRestriction`
-Whether `ResourceNameRestriction` should be applied to enums is an open question:
-
-https://github.com/Azure/azure-openapi-validator/issues/501
-https://github.com/Azure/azure-openapi-validator/pull/714
-
-Until this is resolved, suppress the errors and discuss with your ARM reviewer.
-
-## `PatchBodyParameterSchema`
-The root cause is a bug in typespec-azure:
-
-https://github.com/Azure/typespec-azure/issues/383.
-
-Please see the issue above for the suggested workaround and apply it directly to the spec TypeSpec sources.  The LintDiff error should **not** be ignored or suppressed.
