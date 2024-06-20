@@ -1,4 +1,4 @@
-# Meta-Wiki for the Wiki itself
+Meta-Wiki for the Wiki itself
 
 ## Editing
 
