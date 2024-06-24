@@ -3,3 +3,4 @@ Welcome to the `azure-rest-api-specs` repo. This wiki contains some (but not all
 1. [`/documentation` directory in this repo](../blob/main/documentation)
 2. [Microsoft Azure SDK team documentation at aka.ms/azsdkdocs](https://aka.ms/azsdkdocs) (Microsoft-internal)
 
+Read next: [[About the Wiki]].
