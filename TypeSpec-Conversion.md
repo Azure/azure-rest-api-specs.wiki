@@ -16,3 +16,6 @@ Short link: [aka.ms/typespec/conversion]
 
 3. 
 
+## Links
+* https://azure.github.io/typespec-azure/docs/next/howtos/migrate-swagger/get-started
+* https://azure.github.io/typespec-azure/docs/howtos/migrate-swagger/migrate-arm-tips
