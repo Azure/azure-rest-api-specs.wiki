@@ -35,7 +35,7 @@ $ npx tsp compile .
 
 7. Add all new files to a branch.
 
-8. Iterate on your TypeSpec and generated swagger.  Create a draft PR to run checks that will guide you to get your PR ready to merge.
+8. Iterate on your TypeSpec and generated swagger.  Create a draft PR, to run checks that will guide you to get your PR ready to merge.
 
 ## Links
 * https://azure.github.io/typespec-azure/docs/next/howtos/migrate-swagger/get-started
