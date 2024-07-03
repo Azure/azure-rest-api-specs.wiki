@@ -17,7 +17,9 @@ Short link: [aka.ms/typespec/conversion]
 
 ```
 $ npx @azure-tools/typespec-client-generator-cli convert --swagger-readme ../data-plane/readme.md
+
 OR
+
 $ npx @azure-tools/typespec-client-generator-cli convert --swagger-readme ../resource-manager/readme.md --arm
 ```
 
