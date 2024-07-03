@@ -6,4 +6,4 @@
 * [[About the Wiki]]
 
 ## Under Construction
-* [[Converting from OpenAPI|TypeSpec Conversion]]
+* [[TypeSpec Conversion]]
