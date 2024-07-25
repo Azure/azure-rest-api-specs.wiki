@@ -1,3 +1,6 @@
+## Overview
+* [[Contributing]]
+
 ## TypeSpec
 * [[Swagger LintDiff|Swagger LintDiff for TypeSpec]]
 * [[TypeSpec Validation]]
