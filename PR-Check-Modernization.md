@@ -6,7 +6,8 @@ Improve reliability, performance, maintainability, portability (the ability to r
 2. All pipelines, jobs, etc. move out of DevDiv DevOps org and into GitHub Actions or the azure-sdk DevOps org.
 3. Reduced complexity - Examples: minimize server resources, all tests can be run locally, clear/actionable error messages everywhere
 
-# Checks
+# Tracking
+## Owners
 - Mike 
   - TypeSpecValidation as ESLint rules ([PR](https://github.com/Azure/azure-rest-api-specs/pull/31909))
   - Swagger Avocado
@@ -29,7 +30,7 @@ Improve reliability, performance, maintainability, portability (the ability to r
   - ~~[Dozie] Swagger ApiView~~
   - ~~[Albert] TypeSpec ApiView~~
 
-# Victor's List
+## Victor's List
 _"For those about to simplify, we salute you!"_
 | Date       | Check                                                     | Gladiator |
 | ---------- | --------------------------------------------------------- | --------- |
