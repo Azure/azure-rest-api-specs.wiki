@@ -40,4 +40,5 @@ _"For those about to simplify, we salute you!"_
 | 11/13/24   | Swagger ApiView                                           | Dozie     |
 | 12/11/24   | TypeSpec ApiView<br>- Disable in openapi-alps             | Albert    |
 | 12/11/24   | Add-label, update-labels composite actions                | Mike      |
-| 1/8/25     | SDK Suppression Labels ([PR](https://github.com/Azure/azure-rest-api-specs/pull/31878)) | Jack + Ray|
+| 1/8/25     | SDK Suppression Labels ([PR](https://github.com/Azure/azure-rest-api-specs/pull/31878)) | Jack + Ray |
+| 1/8/25     | Swagger SpellCheck                                        | Daniel    |
