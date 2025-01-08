@@ -11,3 +11,13 @@ Improve reliability, performance, maintainability, portability (the ability to r
 | - | - | - | - | - |
 | - Swagger Avocado<br>- Swagger LintDiff<br>- Swagger BreakingChanges<br>- Pipeline-bot | - CredScan | - ~~SDK azure-resource-manager-schemas~~<br>- ~~TypeSpec Validation (ramp up)~~<br>- ~~Swagger SpellCheck (ramp up)~~<br>- Swagger ApiDocPreview<br>- PR Summary | - SDK azure-sdk-for-* pipelines (SDK automation)<br>- Swagger ModelValidation (TBD)<br>- Swagger SemanticValidation (TBD) | - ~~[Dozie] Swagger ApiView~~<br>- ~~[Albert] TypeSpec ApiView~~ |
 
+# Victor's List
+_"For those about to simplify, we salute you!"_
+| Date       | Check                                                     | Gladiator |
+| ---------- | --------------------------------------------------------- | --------- |
+| 10/9/24    | SDK azure-resource-manager-schemas                        | Daniel    |
+| 10/25/2024 | TypeSpec Validation (perf improvements and GHA migration) | Daniel    |
+| 11/13/24   | Armstrong Validation                                      | Mike      |
+| 11/13/24   | Swagger ApiView                                           | Dozie     |
+| 12/11/24   | TypeSpec ApiView<br>- Disable in openapi-alps             | Albert    |
+| 12/11/24   | Add-label, update-labels composite actions                | Mike      |
