@@ -7,9 +7,27 @@ Improve reliability, performance, maintainability, portability (the ability to r
 3. Reduced complexity - Examples: minimize server resources, all tests can be run locally, clear/actionable error messages everywhere
 
 # Checks
-| Mike | Wes | Daniel | Ray | APIView team |
-| - | - | - | - | - |
-| - TypeSpecValidation as ESLint rules ([PR](https://github.com/Azure/azure-rest-api-specs/pull/31909))<br>- Swagger Avocado<br>- Swagger LintDiff<br>- Swagger BreakingChanges<br>- Pipeline-bot | - CredScan | - ~~SDK azure-resource-manager-schemas~~<br>- ~~TypeSpec Validation (ramp up)~~<br>- ~~Swagger SpellCheck (ramp up)~~<br>- Swagger ApiDocPreview<br>- PR Summary | - SDK azure-sdk-for-* pipelines (SDK automation)<br>- Swagger ModelValidation (TBD)<br>- Swagger SemanticValidation (TBD) | - ~~[Dozie] Swagger ApiView~~<br>- ~~[Albert] TypeSpec ApiView~~ |
+- Mike 
+  - TypeSpecValidation as ESLint rules ([PR](https://github.com/Azure/azure-rest-api-specs/pull/31909))
+  - Swagger Avocado
+  - Swagger LintDiff
+  - Swagger BreakingChanges
+  - Pipeline-bot
+- Wes
+  - CredScan
+- Daniel
+  - ~~SDK azure-resource-manager-schemas~~
+  - ~~TypeSpec Validation (ramp up)~~
+  - ~~Swagger SpellCheck (ramp up)~~
+  - Swagger ApiDocPreview
+  - PR Summary
+- Ray
+  - SDK azure-sdk-for-* pipelines (SDK automation)
+  - Swagger ModelValidation (TBD)
+  - Swagger SemanticValidation (TBD)
+- APIView
+  - ~~[Dozie] Swagger ApiView~~
+  - ~~[Albert] TypeSpec ApiView~~
 
 # Victor's List
 _"For those about to simplify, we salute you!"_
