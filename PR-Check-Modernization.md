@@ -18,6 +18,7 @@ Improve reliability, performance, maintainability, portability (the ability to r
   - Swagger BreakingChanges
 - Wes
   - CredScan
+  - PoliCheck
 - Daniel
   - ~~SDK azure-resource-manager-schemas~~
   - ~~TypeSpec Validation (ramp up)~~
