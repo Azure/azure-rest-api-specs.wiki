@@ -10,10 +10,12 @@ Improve reliability, performance, maintainability, portability (the ability to r
 ## Owners
 - Mike 
   - TypeSpecValidation as ESLint rules ([PR](https://github.com/Azure/azure-rest-api-specs/pull/31909))
+  - ARMAutoSignOff
+  - PR Summary
+  - Pipeline-bot
   - Swagger Avocado
   - Swagger LintDiff
   - Swagger BreakingChanges
-  - Pipeline-bot
 - Wes
   - CredScan
 - Daniel
@@ -21,7 +23,6 @@ Improve reliability, performance, maintainability, portability (the ability to r
   - ~~TypeSpec Validation (ramp up)~~
   - ~~Swagger SpellCheck (ramp up)~~
   - Swagger ApiDocPreview
-  - PR Summary
 - Ray
   - SDK azure-sdk-for-* pipelines (SDK automation)
   - Swagger ModelValidation (TBD)
