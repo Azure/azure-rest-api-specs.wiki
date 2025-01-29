@@ -12,7 +12,8 @@ Improve reliability, performance, maintainability, portability (the ability to r
   - TypeSpecValidation as ESLint rules ([PR](https://github.com/Azure/azure-rest-api-specs/pull/31909))
   - ARMAutoSignOff ([Issue](https://github.com/Azure/azure-rest-api-specs/issues/32173)) ([Prototype](https://github.com/mikeharder/AzurePipelineTests/tree/main/.github))
   - PR Summary
-  - Pipeline-bot
+  - ~~Pipeline-bot~~
+    - Included as part of other named checks
   - Swagger Avocado
   - Swagger LintDiff
   - Swagger BreakingChanges
