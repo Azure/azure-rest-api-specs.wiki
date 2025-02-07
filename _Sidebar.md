@@ -1,8 +1,11 @@
 ## Overview
 * [[Contributing]]
 
+## Checks
+* [[Swagger LintDiff]]
+
 ## TypeSpec
-* [[Swagger LintDiff|Swagger LintDiff for TypeSpec]]
+* [[Swagger LintDiff for TypeSpec]]
 * [[TypeSpec Validation]]
 
 ## Engineering System
