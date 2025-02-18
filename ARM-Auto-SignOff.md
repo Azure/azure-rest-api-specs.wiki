@@ -1,5 +1,6 @@
 ## Remaining Work
-- Ensure "SignOff" and "TypeSpec" use this casing everywhere
+- ~~Ensure "SignOff" and "TypeSpec" use this casing everywhere~~
+  - https://github.com/Azure/azure-rest-api-specs/pull/32682
 - Review "ARM Incremental TypeSpec", "ARM Auto SignOff", and "Update Labels"
   - Correctness
   - Performance
