@@ -3,6 +3,7 @@
 - Review "ARM Incremental TypeSpec", "ARM Auto SignOff", and "Update Labels"
   - Correctness
   - Performance
+- [[ARM Incremental Typespec] Skip check if no files changed match glob `**/resource-manager/**/*.json` (#32649)](https://github.com/Azure/azure-rest-api-specs/issues/32649)
 
 ## Issue Queries
 
