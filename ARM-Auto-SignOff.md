@@ -1,3 +1,9 @@
+## Remaining Work
+- Ensure "SignOff" and "TypeSpec" use this casing everywhere
+- Review "ARM Incremental TypeSpec", "ARM Auto SignOff", and "Update Labels"
+  - Correctness
+  - Performance
+
 ## Issue Queries
 
 ```
