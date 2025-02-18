@@ -10,7 +10,7 @@
 
 ## Engineering System
 * [[PR Check Modernization]]
-* [[ARM Auto Signoff (Preview)]]
+* [[ARM Auto Signoff]]
 
 ## Meta
 * [[About the Wiki]]
