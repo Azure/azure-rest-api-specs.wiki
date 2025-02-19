@@ -2,6 +2,10 @@
 - [[ARM Auto SignOff] Fit and finish issues #32690
 ](https://github.com/Azure/azure-rest-api-specs/issues/32690)
 
+## Test PRs
+- RM TSP: https://github.com/Azure/azure-rest-api-specs/pull/32545
+- DP TSP: https://github.com/Azure/azure-rest-api-specs/pull/32694
+
 ## Issue Queries
 ```
 base:main AND
