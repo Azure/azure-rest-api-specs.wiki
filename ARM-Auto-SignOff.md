@@ -1,13 +1,8 @@
 ## Remaining Work
-- ~~Ensure "SignOff" and "TypeSpec" use this casing everywhere~~
-  - https://github.com/Azure/azure-rest-api-specs/pull/32682
-- Review "ARM Incremental TypeSpec", "ARM Auto SignOff", and "Update Labels"
-  - Correctness
-  - Performance
-- [[ARM Incremental Typespec] Skip check if no files changed match glob `**/resource-manager/**/*.json` (#32649)](https://github.com/Azure/azure-rest-api-specs/issues/32649)
+- [[ARM Auto SignOff] Fit and finish issues #32690
+](https://github.com/Azure/azure-rest-api-specs/issues/32690)
 
 ## Issue Queries
-
 ```
 base:main AND
 is:pr AND
