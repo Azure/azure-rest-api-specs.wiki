@@ -2,6 +2,7 @@
 * [[Contributing]]
 
 ## Checks
+* [[ARM Auto SignOff]]
 * [[Swagger LintDiff]]
 
 ## TypeSpec
@@ -10,7 +11,6 @@
 
 ## Engineering System
 * [[PR Check Modernization]]
-* [[ARM Auto SignOff]]
 
 ## Meta
 * [[About the Wiki]]
