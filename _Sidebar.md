@@ -7,6 +7,8 @@
   * [Adding Scoped Suppressions](/Azure/azure-rest-api-specs/wiki/Swagger-LintDiff#adding-scoped-suppressions)
   * [TypeSpec](/Azure/azure-rest-api-specs/wiki/Swagger-LintDiff#typespec)
 * [[TypeSpec Validation]]
+  * [Running Locally](/Azure/azure-rest-api-specs/wiki/TypeSpec-Validation#running-locally)
+  * [Examples](/Azure/azure-rest-api-specs/wiki/TypeSpec-Validation#examples)
 
 ## Engineering System
 * [[PR Check Modernization]]
