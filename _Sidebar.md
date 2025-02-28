@@ -8,7 +8,7 @@
   * [TypeSpec](/Azure/azure-rest-api-specs/wiki/Swagger-LintDiff#typespec)
 * [[TypeSpec Validation]]
   * [Running Locally](/Azure/azure-rest-api-specs/wiki/TypeSpec-Validation#running-locally)
-  * [Examples](/Azure/azure-rest-api-specs/wiki/TypeSpec-Validation#examples)
+  * [Examples Source and Destination](/Azure/azure-rest-api-specs/wiki/TypeSpec-Validation#examples-source-and-destination)
 
 ## Engineering System
 * [[PR Check Modernization]]
