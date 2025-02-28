@@ -4,7 +4,6 @@
 ## Checks
 * [[ARM Auto SignOff]]
 * [[Swagger LintDiff]]
-* [[Swagger LintDiff for TypeSpec]]
 * [[TypeSpec Validation]]
 
 ## Engineering System
