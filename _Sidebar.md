@@ -15,5 +15,3 @@
 ## Meta
 * [[About the Wiki]]
 
-## Under Construction
-* [[TypeSpec Conversion]]
