@@ -1,6 +1,6 @@
 # Table of Contents
 - [Running Locally](#running-locally)
-- [Examples](#examples)
+- [Examples Source and Destination](#examples-source-and-destination)
 
 ## Running Locally
 To ensure you see the same results from TypeSpecValidation in your PR check and `tsv` on your local machine:
@@ -14,7 +14,7 @@ To ensure you see the same results from TypeSpecValidation in your PR check and 
 4. If you are still having problems, try cloning your branch to a new folder, or try on another machine.
 5. If the problem can be reproduced on a clean machine, request assistance from the [TypeSpec Discussion](https://teams.microsoft.com/l/channel/19%3A906c1efbbec54dc8949ac736633e6bdf%40thread.skype/TypeSpec%20Discussion?groupId=3e17dcb0-4257-4a30-b843-77f47f1d4121&tenantId=72f988bf-86f1-41af-91ab-2d7cd011db47) teams channel.
 
-## Examples
+## Examples Source and Destination
 If you are having problems with diffs from "tsp compile" related to examples, ensure you understand how examples flow from source to destination.
 
 The **source** of examples is under your TypeSpec source code folder, and the **destination** of examples is under the Swagger folder.  The TypeSpec compiler copies from source to destination.  In our sample:
