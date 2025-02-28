@@ -1,3 +1,7 @@
+# Table of Contents
+- [Running Locally](#running-locally)
+- [Examples](#examples)
+
 ## Running Locally
 To ensure you see the same results from TypeSpecValidation in your PR check and `tsv` on your local machine:
 
