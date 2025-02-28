@@ -1,3 +1,7 @@
+# Table of Contents
+- [Adding Scoped Suppressions](#adding-scoped-suppressions)
+- [TypeSpec](#typespec)
+
 # Adding Scoped Suppressions
 When adding suppressions for LintDiff (https://github.com/Azure/autorest/blob/main/docs/generate/suppress-warnings.md), it's recommened to use a `where` clause to scope the suppression to one instance of the error  How to find the JSON path to use for the suppression.
 
