@@ -13,6 +13,9 @@
 ## Engineering System
 * [PR Check Modernization](/Azure/azure-rest-api-specs/issues/32396)
 
+## Specs
+* [[Common Types]]
+
 ## Meta
 * [[About the Wiki]]
 
