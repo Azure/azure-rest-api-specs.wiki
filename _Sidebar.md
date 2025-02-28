@@ -11,7 +11,7 @@
   * [Examples Source and Destination](/Azure/azure-rest-api-specs/wiki/TypeSpec-Validation#examples-source-and-destination)
 
 ## Engineering System
-* [[PR Check Modernization]]
+* [PR Check Modernization](/Azure/azure-rest-api-specs/issues/32396)
 
 ## Meta
 * [[About the Wiki]]
