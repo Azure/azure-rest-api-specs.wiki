@@ -71,6 +71,9 @@ As an exception to the previous note, resource-manager specs **may** be able to 
 ## `AvoidAnonymousTypes`
 Data-plane specs can suppress violations of this rule, since it only exists for the benefit of SDKs generated from swagger, and data-plane SDKs are generated directly from TypeSpec.  Resource-manager specs should **not** suppress violations of this rule, since resource-manager SDKs are generated from OpenAPI, and rely on these errors being fixed.
 
+### `LongRunningResourceAction`
+There is a known issue where `LongRunningResourceAction` in TypeSpec, generates swagger that causes `AvoidAnonymousTypes`.  These errors should be suppressed until the root cause is fixed.  https://github.com/Azure/typespec-azure-pr/issues/3349
+
 ## `EvenSegmentedPathForPutOperation`
 If `EvenSegmentedPathForPutOperation` is failing for OpenAPI generated from TypeSpec using `@singleton` (OpenAPI path ends with `/default`), we believe this is a false positive: https://github.com/Azure/azure-openapi-validator/issues/646
 
