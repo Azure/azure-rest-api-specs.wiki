@@ -3,6 +3,7 @@
 
 ## Checks
 * [[ARM Auto SignOff]]
+* [[Swagger Avocado]]
 * [[Swagger LintDiff]]
   * [Adding Scoped Suppressions](/Azure/azure-rest-api-specs/wiki/Swagger-LintDiff#adding-scoped-suppressions)
   * [TypeSpec](/Azure/azure-rest-api-specs/wiki/Swagger-LintDiff#typespec)
