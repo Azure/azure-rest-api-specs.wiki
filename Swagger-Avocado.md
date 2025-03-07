@@ -12,7 +12,7 @@ https://github.com/Azure/avocado?tab=readme-ov-file#how-to-solve-errors
 ```
 $ cd azure-rest-api-specs
 $ npm ci
-$ npx avocado -d specification/contosowidgetmanager
+$ npx avocado --excludePaths common-types -d specification/contosowidgetmanager
 ```
 
 # Known Issues
