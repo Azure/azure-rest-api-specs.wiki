@@ -8,8 +8,14 @@ Package: https://www.npmjs.com/package/@azure/avocado
 # Fixing Errors
 https://github.com/Azure/avocado?tab=readme-ov-file#how-to-solve-errors
 
-# Known Issues
+# Running Locally
+```
+$ cd azure-rest-api-specs
+$ npm ci
+$ npx avocado -d specification/contosowidgetmanager
+```
 
+# Known Issues
 * [Allow specs with readme.md in sub-folders under resource-manager](https://github.com/Azure/azure-rest-api-specs/issues/32445)
 * [Fails on "missing APIs in default tag" even if they have been deprecated and/or removed](https://github.com/Azure/avocado/issues/150)
 
