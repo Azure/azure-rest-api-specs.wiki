@@ -1,6 +1,5 @@
 ## Remaining Work
-- [[ARM Auto SignOff] Fit and finish issues #32690
-](https://github.com/Azure/azure-rest-api-specs/issues/32690)
+- [ARM Auto SignOff] Update for GA: https://github.com/Azure/azure-rest-api-specs/pull/33440
 
 ## Test PRs
 - RM TSP: https://github.com/Azure/azure-rest-api-specs/pull/32545
@@ -23,7 +22,7 @@ https://github.com/Azure/azure-rest-api-specs/issues?q=base%3Amain%20AND%20is%3A
 ## Source Code
 * ARM Incremental TypeSpec
   * Determines if PR contains only incremental changes to an existing TypeSpec RP
-  * https://github.com/Azure/azure-rest-api-specs/blob/main/.github/workflows/arm-incremental-typespec-preview.yaml
+  * https://github.com/Azure/azure-rest-api-specs/blob/main/.github/workflows/arm-incremental-typespec.yaml
 * ARM Auto SignOff
   * Combines results of "ARM Incremental TypeSpec", labels, and checks to determine if PR is eligible for auto sign-off
-  * https://github.com/Azure/azure-rest-api-specs/blob/main/.github/workflows/arm-auto-signoff-preview.yaml
+  * https://github.com/Azure/azure-rest-api-specs/blob/main/.github/workflows/arm-auto-signoff.yaml
