@@ -11,6 +11,7 @@ base:main AND
 is:pr AND
 is:open AND
 (label:ARMAutoSignOffPreview OR
+ label:ARMAutoSignOff OR
  (label:TypeSpec AND
   label:ARMReview AND
   -label:NotReadyForARMReview AND
