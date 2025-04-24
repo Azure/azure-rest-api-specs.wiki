@@ -31,7 +31,7 @@ If you are changing examples, you must **first** change the copy under your Type
 
 ## Suppress `SdkTspConfigValidation` rule
 
-If you want to skip all validations about emitter options and parameters, you need to suppress `SdkTspConfigValidation` rule by adding a `suppressions.yaml` file in the root folder of your service.
+If you want to skip all validations about emitter options and parameters, you need to suppress `SdkTspConfigValidation` rule by adding or updating `suppressions.yaml` file with the following content in the root folder of your service.
 
 ```
 - tool: TypeSpecValidation
@@ -44,7 +44,7 @@ If you want to skip all validations about emitter options and parameters, you ne
 
 ## Suppress sub rules in `SdkTspConfigValidation` 
 
-If you want to skip part of the validations about emitter options and parameters, you need to suppress sub-rules in `SdkTspConfigValidation` rule by adding a `suppressions.yaml` file in the root folder of your service.
+If you want to skip part of the validations about emitter options and parameters, you need to suppress sub-rules in `SdkTspConfigValidation` rule by adding or updating `suppressions.yaml` file with the following content in the root folder of your service.
 
 ```
 - tool: TypeSpecValidation
