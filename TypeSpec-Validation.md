@@ -31,6 +31,8 @@ If you are changing examples, you must **first** change the copy under your Type
 
 > For now, only `SdkTspConfigValidation` supports suppression.
 
+Rules can be suppressed via adding `suppressions.yaml`.
+
 ## SdkTspConfigValidation Rule Suppression
 
 You can suppress either the entire `SdkTspConfigValidation` rule or sub-rules in the `SdkTspConfigValidation` rule to skip validations of validations of emitter options and parameters in `tspconfig.yaml`.
