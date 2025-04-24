@@ -54,6 +54,8 @@ If you want to skip all validations of emitter options and parameters in `tspcon
 
 If you want to skip part of the validations of emitter options and parameters in `tspconfig.yaml`, you need to suppress sub-rules in `SdkTspConfigValidation` rule by adding or updating `suppressions.yaml` file with the following content in the root folder of your service.
 
+> for nested option like `package-details: name: "xxx"`, sub rule can be expressed like `options.<emitter-name>.package-details.name`
+
 ```
 - tool: TypeSpecValidation
   paths:
@@ -61,7 +63,7 @@ If you want to skip part of the validations of emitter options and parameters in
   rules:
     - SdkTspConfigValidation
   sub-rules:
-    - my.option.a
-    - my.option.b
+    - parameters.<key-to-validate>.default
+    - options.<emitter-mame>.<key-to-validate>
   reason: the-reason-you-want-to-suppress
 ```
