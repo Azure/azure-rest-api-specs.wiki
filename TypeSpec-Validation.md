@@ -56,12 +56,12 @@ To do this, add or update the `suppressions.yaml` file in your service's root fo
 ### Suppress Specific Sub-rules within SdkTspConfigValidation
 
 If you only need to bypass validation for **specific** emitter options or parameters, you can suppress individual sub-rules.
-Add or update your suppressions.yaml file with the following structure, specifying the sub-rules to ignore:
+Add or update your `suppressions.yaml` file with the following structure, specifying the sub-rules to ignore:
 Sub-rule Syntax:
 
-- For parameters: parameters.<parameter-key>.default
-- For emitter options: options.<emitter-name>.<option-key>
-- For nested options (e.g., `package-details: name: "xxx"`), use dot notation: options.<emitter-name>.package-details.name
+- For parameters: `parameters.<parameter-key>.default`
+- For emitter options: `options.<emitter-name>.<option-key>`
+- For nested options (e.g., `package-details: name: "xxx"`), use dot notation: `options.<emitter-name>.package-details.name`
 
 ```yaml
 - tool: TypeSpecValidation
