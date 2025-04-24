@@ -29,41 +29,53 @@ If you are changing examples, you must **first** change the copy under your Type
 
 # Validation Rule Suppression
 
-> For now, only `SdkTspConfigValidation` supports suppression.
+You can suppress specific validation rules within `TypeSpecValidation` by creating or modifying a `suppressions.yaml` file in the root directory of your service specification.
 
-Rules can be suppressed via adding `suppressions.yaml`.
+> **Note:** Currently, only the `SdkTspConfigValidation` rule supports suppression.
 
-## SdkTspConfigValidation Rule Suppression
+## Suppressing SdkTspConfigValidation Rules
 
-You can suppress either the entire `SdkTspConfigValidation` rule or sub-rules in the `SdkTspConfigValidation` rule to skip validations of validations of emitter options and parameters in `tspconfig.yaml`.
+The `SdkTspConfigValidation` rule is responsible for validating emitter options and parameters defined in your `tspconfig.yaml` file. You have the flexibility to suppress this rule entirely or target specific sub-rules within it.
 
-### Suppress `SdkTspConfigValidation` rule
+### Suppress the Entire SdkTspConfigValidation Rule
 
-If you want to skip all validations of emitter options and parameters in `tspconfig.yaml`, you need to suppress `SdkTspConfigValidation` rule by adding or updating `suppressions.yaml` file with the following content in the root folder of your service.
+If you need to skip **all** validation checks for emitter options and parameters within a particular `tspconfig.yaml` file, you can suppress the entire `SdkTspConfigValidation` rule.
 
-```
+To do this, add or update the `suppressions.yaml` file in your service's root folder with the following content:
+
+```yaml
 - tool: TypeSpecValidation
   paths:
-    - /path/to/the/file/you/want/to/suppress
+    # Specify the path to the tspconfig.yaml file where suppression should apply
+    - /path/to/tspconfig.yaml
   rules:
     - SdkTspConfigValidation
-  reason: the-reason-you-want-to-suppress
+  reason: the-reason-you-want-to-suppress # Explain why this suppression is necessary
 ```
 
-### Suppress sub rules in `SdkTspConfigValidation` rule
+### Suppress Specific Sub-rules within SdkTspConfigValidation
 
-If you want to skip part of the validations of emitter options and parameters in `tspconfig.yaml`, you need to suppress sub-rules in `SdkTspConfigValidation` rule by adding or updating `suppressions.yaml` file with the following content in the root folder of your service.
+If you only need to bypass validation for **specific** emitter options or parameters, you can suppress individual sub-rules.
+Add or update your suppressions.yaml file with the following structure, specifying the sub-rules to ignore:
+Sub-rule Syntax:
 
-> for nested option like `package-details: name: "xxx"`, sub rule can be expressed like `options.<emitter-name>.package-details.name`
+- For parameters: parameters.<parameter-key>.default
+- For emitter options: options.<emitter-name>.<option-key>
+- For nested options (e.g., `package-details: name: "xxx"`), use dot notation: options.<emitter-name>.package-details.name
 
-```
+```yaml
 - tool: TypeSpecValidation
   paths:
-    - /path/to/the/file/you/want/to/suppress
+    # Specify the path to the tspconfig.yaml file where suppression should apply
+    - /path/to/tspconfig.yaml
   rules:
     - SdkTspConfigValidation
   sub-rules:
-    - parameters.<key-to-validate>.default
-    - options.<emitter-mame>.<key-to-validate>
-  reason: the-reason-you-want-to-suppress
+    # Example: Suppress validation for a specific parameter's default value
+    - parameters.<key-to-validate>.default 
+    # Example: Suppress validation for a specific emitter option
+    - options.<emitter-name>.<key-to-validate>
+    # Example: Suppress validation for a nested emitter option
+    - options.<emitter-name>.package-details.name 
+  reason: the-reason-you-want-to-suppress # Explain why this suppression is necessary
 ```
