@@ -1,6 +1,7 @@
 # Table of Contents
 - [Running Locally](#running-locally)
 - [Examples Source and Destination](#examples-source-and-destination)
+- [SdkTspConfigValidation Rule Suppression](#sdkTspConfigValidation-rule-suppression)
 
 # Running Locally
 To ensure you see the same results from TypeSpecValidation in your PR check and `tsv` on your local machine:
@@ -25,3 +26,34 @@ The **source** of examples is under your TypeSpec source code folder, and the **
   * https://github.com/Azure/azure-rest-api-specs/tree/main/specification/contosowidgetmanager/resource-manager/Microsoft.Contoso/preview/2021-10-01-preview/examples
 
 If you are changing examples, you must **first** change the copy under your TypeSpec folder, and then run `tsp compile` (or `tsv` which calls `compile`) to update the copies in your Swagger folder.
+
+# SdkTspConfigValidation Rule Suppression
+
+## Suppress `SdkTspConfigValidation` rule
+
+If you want to skip all validations about emitter options and parameters, you need to suppress `SdkTspConfigValidation` rule by adding a `suppressions.yaml` file in the root folder of your service.
+
+```
+- tool: TypeSpecValidation
+  paths:
+    - /path/to/the/file/you/want/to/suppress
+  rules:
+    - SdkTspConfigValidation
+  reason: the-reason-you-want-to-suppress
+```
+
+## Suppress sub rules in `SdkTspConfigValidation` 
+
+If you want to skip part of the validations about emitter options and parameters, you need to suppress sub-rules in `SdkTspConfigValidation` rule by adding a `suppressions.yaml` file in the root folder of your service.
+
+```
+- tool: TypeSpecValidation
+  paths:
+    - /path/to/the/file/you/want/to/suppress
+  rules:
+    - SdkTspConfigValidation
+  sub-rules:
+    - my.option.a
+    - my.option.b
+  reason: the-reason-you-want-to-suppress
+```
