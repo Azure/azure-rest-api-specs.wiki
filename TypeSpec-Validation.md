@@ -2,6 +2,7 @@
 - [Running Locally](#running-locally)
 - [Examples Source and Destination](#examples-source-and-destination)
 - [Validation Rule Suppression](#validation-rule-suppression)
+- [Rules](#rules)
 
 # Running Locally
 To ensure you see the same results from TypeSpecValidation in your PR check and `tsv` on your local machine:
@@ -79,3 +80,12 @@ Sub-rule Syntax:
     - options.<emitter-name>.package-details.name 
   reason: the-reason-you-want-to-suppress # Explain why this suppression is necessary
 ```
+
+# Rules
+> TODO
+## SdkTspConfigValidation
+### Javascript
+### Python
+### Go
+### Java
+### .Net
