@@ -87,16 +87,154 @@ Sub-rule Syntax:
 ### JavaScript
 #### Management Plane
 For management plane, Please follow the below steps to configure. If you encounter any issues, please seek help in the <a href="https://teams.microsoft.com/l/channel/19%3A408c5f1322ee4303b02b5da9c5ff6137%40thread.skype/Language%20-%20JavaScript%20-%20Reviews?groupId=3e17dcb0-4257-4a30-b843-77f47f1d4121&tenantId=72f988bf-86f1-41af-91ab-2d7cd011db47" rel="noreferrer noopener" title="https://teams.microsoft.com/l/channel/19%3a408c5f1322ee4303b02b5da9c5ff6137%40thread.skype/language%20-%20javascript%20-%20reviews?groupid=3e17dcb0-4257-4a30-b843-77f47f1d4121&tenantid=72f988bf-86f1-41af-91ab-2d7cd011db47" target="_blank">JS channel</a>
+#### service-dir:
+- Allowed values: strings that matches the regex `/^sdk\/.*$/`
+- example: `sdk/aaa`
 #### experimental-extensible-enums
 - Allowed values: `true`
 
 #### package-dir: 
 - Allowed values: strings that matches the regex `/^arm(?:-[a-z]+)+$/`
 - example: `arm-aaa-bbb`
+
 #### package-details.name:
 - Allowed values: strings that matches the regex `/^arm(?:-[a-z]+)+$/`
 - example: `@azure/arm-aaa-bbb`
+
+#### Data Plane
+For data plane, Please follow the below steps to configure. If you encounter any issues, please seek help in the <a href="https://teams.microsoft.com/l/channel/19%3A408c5f1322ee4303b02b5da9c5ff6137%40thread.skype/Language%20-%20JavaScript%20-%20Reviews?groupId=3e17dcb0-4257-4a30-b843-77f47f1d4121&tenantId=72f988bf-86f1-41af-91ab-2d7cd011db47" rel="noreferrer noopener" title="https://teams.microsoft.com/l/channel/19%3a408c5f1322ee4303b02b5da9c5ff6137%40thread.skype/language%20-%20javascript%20-%20reviews?groupid=3e17dcb0-4257-4a30-b843-77f47f1d4121&tenantid=72f988bf-86f1-41af-91ab-2d7cd011db47" target="_blank">JS channel</a>
+#### service-dir:
+- Allowed values: strings that matches the regex `/^sdk\/.*$/`
+- example: `sdk/aaa`
+#### package-dir: 
+- Allowed values: strings that matches the regex `/^(?:[a-z]+-)+rest$/`
+- example: `arm-aaa-rest`
+
+#### package-details.name:
+- Allowed values: strings that matches the regex `/^\@azure-rest\/[a-z]+(?:-[a-z]+)*$/`
+- example: `@azure-rest/aaa-bbb`
+
 ### Python
+#### Management Plane
+For management plane, Please follow the below steps to configure. If you encounter any issues, please seek help in the <a href="https://teams.microsoft.com/l/channel/19%3A4175567f1e154a80ab5b88cbd22ea92f%40thread.skype/Language%20-%20Python%20-%20Reviews?groupId=3e17dcb0-4257-4a30-b843-77f47f1d4121&tenantId=72f988bf-86f1-41af-91ab-2d7cd011db47" rel="noreferrer noopener" title="https://teams.microsoft.com/l/channel/19%3A4175567f1e154a80ab5b88cbd22ea92f%40thread.skype/Language%20-%20Python%20-%20Reviews?groupId=3e17dcb0-4257-4a30-b843-77f47f1d4121&tenantId=72f988bf-86f1-41af-91ab-2d7cd011db47" target="_blank">python channel</a>
+#### service-dir：
+- Allowed values: strings that matches the regex `/^sdk\/[^\/]*$/`
+- example: `sdk/aaa`
+
+#### package-dir:
+- Allowed values: strings that matches the regex `/^azure-mgmt(-[a-z]+){1,2}$/`
+- example: `azure-mgmt-aaa`
+
+#### namespace:
+- Allowed values: strings that matches the regex `/^azure\.mgmt(\.[a-z]+){1,2}$/`
+- example: `azure.mgmt.aaa`
+
+#### generate-test:
+- Allowed values: `true`
+
+#### generate-sample:
+- Allowed values: `true`
+
+#### Data Plane
+For data plane, Please follow the below steps to configure. If you encounter any issues, please seek help in the <a href="https://teams.microsoft.com/l/channel/19%3A4175567f1e154a80ab5b88cbd22ea92f%40thread.skype/Language%20-%20Python%20-%20Reviews?groupId=3e17dcb0-4257-4a30-b843-77f47f1d4121&tenantId=72f988bf-86f1-41af-91ab-2d7cd011db47" rel="noreferrer noopener" title="https://teams.microsoft.com/l/channel/19%3A4175567f1e154a80ab5b88cbd22ea92f%40thread.skype/Language%20-%20Python%20-%20Reviews?groupId=3e17dcb0-4257-4a30-b843-77f47f1d4121&tenantId=72f988bf-86f1-41af-91ab-2d7cd011db47" target="_blank">python channel</a>
+#### service-dir：
+- Allowed values: strings that matches the regex `/^sdk\/[^\/]*$/`
+- example: `sdk/aaa`
+
+#### package-dir:
+- Allowed values: strings that matches the regex `/^azure(-[a-z]+){1,3}$/`
+- example: `azure-aaa-bbb-ccc`
+
+#### generate-test:
+- Allowed values: `true`
+
+#### generate-sample:
+- Allowed values: `true`
+
 ### Go
+#### Management Plane
+For management plane, Please follow the below steps to configure. If you encounter any issues, please seek help in the <a href="https://teams.microsoft.com/l/channel/19%3A104f00188bb64ef48d1b4d94ccb7a361%40thread.skype/Language%20-%20Go?groupId=3e17dcb0-4257-4a30-b843-77f47f1d4121&tenantId=72f988bf-86f1-41af-91ab-2d7cd011db47" rel="noreferrer noopener" title="https://teams.microsoft.com/l/channel/19%3A104f00188bb64ef48d1b4d94ccb7a361%40thread.skype/Language%20-%20Go?groupId=3e17dcb0-4257-4a30-b843-77f47f1d4121&tenantId=72f988bf-86f1-41af-91ab-2d7cd011db47" target="_blank">go channel</a>
+#### service-dir:
+- Allowed values: strings that matches the regex `/^sdk\/resourcemanager\/[^\/]*$/`
+- example: `sdk/resourcemanager/aaa`
+
+#### package-dir:
+- Allowed values: strings that matches the regex `/^arm[^\/]*$/`
+- example: `armaaa`
+
+#### module:
+- Allowed values: strings that matches the regex `/^github.com\/Azure\/azure-sdk-for-go\/.*$/`
+- example: `github.com/Azure/azure-sdk-for-go/aaa`
+
+#### fix-const-stuttering:
+- Allowed values: `true`
+
+#### generate-samples:
+- Allowed values: `true`
+
+#### generate-fakes:
+- Allowed values: `true`
+
+#### head-as-boolean:
+- Allowed values: `true`
+
+#### inject-spans:
+- Allowed values: `true`
+
+#### Data Plane
+For data plane, Please follow the below steps to configure. If you encounter any issues, please seek help in the <a href="https://teams.microsoft.com/l/channel/19%3A104f00188bb64ef48d1b4d94ccb7a361%40thread.skype/Language%20-%20Go?groupId=3e17dcb0-4257-4a30-b843-77f47f1d4121&tenantId=72f988bf-86f1-41af-91ab-2d7cd011db47" rel="noreferrer noopener" title="https://teams.microsoft.com/l/channel/19%3A104f00188bb64ef48d1b4d94ccb7a361%40thread.skype/Language%20-%20Go?groupId=3e17dcb0-4257-4a30-b843-77f47f1d4121&tenantId=72f988bf-86f1-41af-91ab-2d7cd011db47" target="_blank">go channel</a>
+#### service-dir:
+- Allowed values: strings that matches the regex `/^sdk\/.*$/`
+- example: `sdk/aaa`
+
+#### package-dir:
+- Allowed values: strings that matches the regex `/^az.*$/`
+- example: `az1/2/3`
+
+#### module:
+- Allowed values: strings that matches the regex `/^github.com/Azure/azure-sdk-for-go/.*$/` or `undefined`
+- example: `github.com/Azure/azure-sdk-for-go/aaa`
+
+#### generate-fakes:
+- Allowed values: `true`
+
+#### inject-spans:
+- Allowed values: `true`
+
 ### Java
+#### Management Plane
+For management plane, Please follow the below steps to configure. If you encounter any issues, please seek help in the <a href="https://teams.microsoft.com/l/channel/19%3A5e673e41085f4a7eaaf20823b85b2b53%40thread.skype/Language%20-%20Java?groupId=3e17dcb0-4257-4a30-b843-77f47f1d4121&tenantId=72f988bf-86f1-41af-91ab-2d7cd011db47" rel="noreferrer noopener" title="https://teams.microsoft.com/l/channel/19%3A5e673e41085f4a7eaaf20823b85b2b53%40thread.skype/Language%20-%20Java?groupId=3e17dcb0-4257-4a30-b843-77f47f1d4121&tenantId=72f988bf-86f1-41af-91ab-2d7cd011db47" target="_blank">java channel</a>
+#### service-dir:
+- Allowed values: strings that matches the regex `/^sdk\/.*$/`
+- example: `sdk/aaa`
+#### package-dir:
+- Allowed values: strings that matches the regex `/^azure(-\w+)+$/`
+- example: `azure-aaa`
 ### .Net
+#### Management Plane
+For management plane, Please follow the below steps to configure. If you encounter any issues, please seek help in the <a href="https://teams.microsoft.com/l/channel/19%3A7b87fb348f224b37b6206fa9d89a105b%40thread.skype/Language%20-%20DotNet?groupId=3e17dcb0-4257-4a30-b843-77f47f1d4121&tenantId=72f988bf-86f1-41af-91ab-2d7cd011db47" rel="noreferrer noopener" title="https://teams.microsoft.com/l/channel/19%3A7b87fb348f224b37b6206fa9d89a105b%40thread.skype/Language%20-%20DotNet?groupId=3e17dcb0-4257-4a30-b843-77f47f1d4121&tenantId=72f988bf-86f1-41af-91ab-2d7cd011db47" target="_blank">.Net channel</a>
+#### service-dir:
+- Allowed values: strings that matches the regex `/^sdk\/.*$/`
+- example: `sdk/aaa`
+#### package-dir:
+- Allowed values: strings that matches the regex `/^Azure\.ResourceManager\./`
+- example: `Azure.ResourceManager.AAA`
+#### namespace:
+- Allowed values: `package-dir` or `{package-dir}`
+- example: `Azure.aaa`, `package-dir`
+#### clear-output-folder:
+- Allowed values: `true`
+
+#### Data Plane
+For data plane, Please follow the below steps to configure. If you encounter any issues, please seek help in the <a href="https://teams.microsoft.com/l/channel/19%3A7b87fb348f224b37b6206fa9d89a105b%40thread.skype/Language%20-%20DotNet?groupId=3e17dcb0-4257-4a30-b843-77f47f1d4121&tenantId=72f988bf-86f1-41af-91ab-2d7cd011db47" rel="noreferrer noopener" title="https://teams.microsoft.com/l/channel/19%3A7b87fb348f224b37b6206fa9d89a105b%40thread.skype/Language%20-%20DotNet?groupId=3e17dcb0-4257-4a30-b843-77f47f1d4121&tenantId=72f988bf-86f1-41af-91ab-2d7cd011db47" target="_blank">.Net channel</a>
+#### service-dir:
+- Allowed values: strings that matches the regex `/^sdk\/.*$/`
+- example: `sdk/aaa`
+#### package-dir:
+- Allowed values: strings that start with `Azure.`
+- example: `Azure.aaa`
+#### namespace:
+- Allowed values: `package-dir` or `{package-dir}`
+- example: `Azure.aaa`, `package-dir`
+#### clear-output-folder:
+- Allowed values: `true`
