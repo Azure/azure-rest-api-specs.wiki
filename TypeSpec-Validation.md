@@ -98,7 +98,7 @@ Sub-rule Syntax:
   - example: `arm-aaa-bbb`
 
 - **`package-details.name`**
-  - Allowed values: strings that matches the regex `/^arm(?:-[a-z]+)+$/`
+  - Allowed values: strings that matches the regex `/^\@azure\/arm(?:-[a-z]+)+$/`
   - example: `@azure/arm-aaa-bbb`
 
 #### Data Plane
@@ -161,8 +161,8 @@ Sub-rule Syntax:
   - example: `armaaa`
 
 - **`module`**
-  - Allowed values: strings that matches the regex `/^github.com\/Azure\/azure-sdk-for-go\/.*$/`
-  - example: `github.com/Azure/azure-sdk-for-go/aaa`
+  - Allowed values: strings that matches the regex `github.com/Azure/azure-sdk-for-go/{service-dir}/{package-dir}`
+  - example: `github.com/Azure/azure-sdk-for-go/{service-dir}/{package-dir}`
 
 - **`fix-const-stuttering`**
   - Allowed values: `true`
@@ -190,7 +190,7 @@ Sub-rule Syntax:
 
 - **`module`**
   - Allowed values: strings that matches the regex `/^github.com/Azure/azure-sdk-for-go/.*$/` or `undefined`
-  - example: `github.com/Azure/azure-sdk-for-go/aaa`
+  - example: `github.com/Azure/azure-sdk-for-go/aaa`, `undefined`
 
 - **`generate-fakes`**
   - Allowed values: `true`
@@ -211,14 +211,14 @@ Sub-rule Syntax:
 > Please follow the below steps to configure. If you encounter any issues, please seek help in the <a href="https://teams.microsoft.com/l/channel/19%3A7b87fb348f224b37b6206fa9d89a105b%40thread.skype/Language%20-%20DotNet?groupId=3e17dcb0-4257-4a30-b843-77f47f1d4121&tenantId=72f988bf-86f1-41af-91ab-2d7cd011db47" rel="noreferrer noopener" title="https://teams.microsoft.com/l/channel/19%3A7b87fb348f224b37b6206fa9d89a105b%40thread.skype/Language%20-%20DotNet?groupId=3e17dcb0-4257-4a30-b843-77f47f1d4121&tenantId=72f988bf-86f1-41af-91ab-2d7cd011db47" target="_blank">.Net channel</a>
 #### Management Plane
 - **`service-dir`**
-  - Allowed values: strings that matches the regex `/^sdk\/.*$/`
+  - Allowed values: strings that matches the regex `/^sdk\/[^\/]*$/`
   - example: `sdk/aaa`
 - **`package-dir`**
   - Allowed values: strings that matches the regex `/^Azure\.ResourceManager\./`
   - example: `Azure.ResourceManager.AAA`
 - **`namespace`**
   - Allowed values: `package-dir` or `{package-dir}`
-  - example: `Azure.aaa`, `package-dir`
+  - example: `package-dir`, `Azure.ResourceManager.AAA`
 - **`clear-output-folder`**
   - Allowed values: `true`
 
@@ -231,6 +231,6 @@ Sub-rule Syntax:
   - example: `Azure.aaa`
 - **`namespace`**
   - Allowed values: `package-dir` or `{package-dir}`
-  - example: `Azure.aaa`, `package-dir`
+  - example: `package-dir`, `Azure.aaa`
 - **`clear-output-folder`**
   - Allowed values: `true`
