@@ -84,7 +84,7 @@ Sub-rule Syntax:
 # Rules
 > TODO
 ## SdkTspConfigValidation
-### JavaScript
+### JavaScript Sub Rules
 > Please follow the below steps to configure. If you encounter any issues, please seek help in the <a href="https://teams.microsoft.com/l/channel/19%3A408c5f1322ee4303b02b5da9c5ff6137%40thread.skype/Language%20-%20JavaScript%20-%20Reviews?groupId=3e17dcb0-4257-4a30-b843-77f47f1d4121&tenantId=72f988bf-86f1-41af-91ab-2d7cd011db47" rel="noreferrer noopener" title="https://teams.microsoft.com/l/channel/19%3a408c5f1322ee4303b02b5da9c5ff6137%40thread.skype/language%20-%20javascript%20-%20reviews?groupid=3e17dcb0-4257-4a30-b843-77f47f1d4121&tenantid=72f988bf-86f1-41af-91ab-2d7cd011db47" target="_blank">JS channel</a>
 #### Management Plane
 - **`service-dir`**
