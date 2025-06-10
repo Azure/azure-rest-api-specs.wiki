@@ -82,7 +82,6 @@ Sub-rule Syntax:
 ```
 
 # Rules
-> TODO
 ## SdkTspConfigValidation
 ### Parameters
 - **`parameters.default.service-dir`**
