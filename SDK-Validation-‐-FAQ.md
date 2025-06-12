@@ -1,3 +1,5 @@
+| Short Link: | [aka.ms/azsdk/sdk-automation-faq](https://aka.ms/azsdk/sdk-automation-faq) |
+|--|--|
 # Table of Contents
 - [How to Download the Generated Artifacts](#how-to-download-the-generated-artifacts)
   - [Prerequisites](#prerequisites)
