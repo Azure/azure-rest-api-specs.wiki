@@ -1,17 +1,15 @@
-# FAQ
-
-- [FAQ](#faq)
-  - [How to Download the Generated Artifacts](#how-to-download-the-generated-artifacts)
-    - [Prerequisites](#prerequisites)
-    - [Steps to Download Artifacts](#steps-to-download-artifacts)
-  - [How to View the Html Report of `SDK Validation` Checks Result](#how-to-view-the-html-report-of-sdk-validation-checks-result)
-  - [How to View the Detailed SDK Generation Errors](#how-to-view-the-detailed-sdk-generation-errors)
-  - [Locating an Automatically Generated SDK Pull Request from Your API Specs](#locating-an-automatically-generated-sdk-pull-request-from-your-api-specs)
-  - [Common Error Fix Guidance](#common-error-fix-guidance)
-    - [Import Resolution Errors](#import-resolution-errors)
-      - [Error Pattern: `import-not-found`](#error-pattern-import-not-found)
-  - [.NET SDK Generation Error Fix Guidance](#net-sdk-generation-error-fix-guidance)
-    - [How to Fix Naming Violations for Management Plane SDK](#how-to-fix-naming-violations-for-management-plane-sdk)
+# Table of Contents
+- [How to Download the Generated Artifacts](#how-to-download-the-generated-artifacts)
+  - [Prerequisites](#prerequisites)
+  - [Steps to Download Artifacts](#steps-to-download-artifacts)
+- [How to View the Html Report of `SDK Validation` Checks Result](#how-to-view-the-html-report-of-sdk-validation-checks-result)
+- [How to View the Detailed SDK Generation Errors](#how-to-view-the-detailed-sdk-generation-errors)
+- [Locating an Automatically Generated SDK Pull Request from Your API Specs](#locating-an-automatically-generated-sdk-pull-request-from-your-api-specs)
+- [Common Error Fix Guidance](#common-error-fix-guidance)
+ - [Import Resolution Errors](#import-resolution-errors)
+   - [Error Pattern: `import-not-found`](#error-pattern-import-not-found)
+- [.NET SDK Generation Error Fix Guidance](#net-sdk-generation-error-fix-guidance)
+  - [How to Fix Naming Violations for Management Plane SDK](#how-to-fix-naming-violations-for-management-plane-sdk)
 
 ## How to Download the Generated Artifacts
 
