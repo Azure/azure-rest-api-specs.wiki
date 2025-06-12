@@ -12,7 +12,7 @@
   * [Examples Source and Destination](/Azure/azure-rest-api-specs/wiki/TypeSpec-Validation#examples-source-and-destination)
   * [Rules](/Azure/azure-rest-api-specs/wiki/TypeSpec-Validation#rules)
 * [[SDK Validation]]
-  * [FAQ](https://github.com/Azure/azure-rest-api-specs/wiki/SDK-Validation-%E2%80%90-FAQ)
+  * [FAQ](/Azure/azure-rest-api-specs/wiki/SDK-Validation-%E2%80%90-FAQ)
   * [How to Download the Generated Artifacts](https://github.com/Azure/azure-rest-api-specs/wiki/SDK-Validation-%E2%80%90-FAQ#how-to-download-the-generated-artifacts)
   * [How to View the Html Report of result](https://github.com/Azure/azure-rest-api-specs/wiki/SDK-Validation-%E2%80%90-FAQ#how-to-view-the-html-report-of-sdk-validation-checks-result)
   * [How to View the Detailed SDK Generation Errors](https://github.com/Azure/azure-rest-api-specs/wiki/SDK-Validation-%E2%80%90-FAQ#how-to-view-the-detailed-sdk-generation-errors)
