@@ -11,7 +11,8 @@
   * [Running Locally](/Azure/azure-rest-api-specs/wiki/TypeSpec-Validation#running-locally)
   * [Examples Source and Destination](/Azure/azure-rest-api-specs/wiki/TypeSpec-Validation#examples-source-and-destination)
   * [Rules](/Azure/azure-rest-api-specs/wiki/TypeSpec-Validation#rules)
-
+* [[SDK Validation]]
+  * [FAQ](https://github.com/Azure/azure-rest-api-specs/wiki/SDK-Validation-%E2%80%90-FAQ)
 ## Engineering System
 * [PR Check Modernization](/Azure/azure-rest-api-specs/issues/32396)
 
