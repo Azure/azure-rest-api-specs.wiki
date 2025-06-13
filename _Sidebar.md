@@ -8,11 +8,11 @@
 * [[SDK Validation]]
 * [[SDK Breaking Changes]]
 
-## Engineering System
-* [PR Check Modernization](/Azure/azure-rest-api-specs/issues/32396)
-
 ## Specs
 * [[Common Types]]
+
+## Engineering System
+* [PR Check Modernization](/Azure/azure-rest-api-specs/issues/32396)
 
 ## Meta
 * [[About the Wiki]]
