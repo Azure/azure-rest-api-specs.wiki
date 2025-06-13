@@ -2,7 +2,6 @@
 * [[Contributing]]
 
 ## Checks
-* [[ARM Auto SignOff]]
 * [[Swagger Avocado]]
 * [[Swagger LintDiff]]
 * [[TypeSpec Validation]]
