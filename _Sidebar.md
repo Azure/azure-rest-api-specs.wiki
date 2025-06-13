@@ -6,7 +6,7 @@
 * [[Swagger Avocado]]
 * [[Swagger LintDiff]]
 * [[TypeSpec Validation]]
-* [[SDK Validation FAQ]]
+* [[SDK Validation]]
 * [[SDK Breaking Change Review Workflow]]
 
 ## Engineering System
