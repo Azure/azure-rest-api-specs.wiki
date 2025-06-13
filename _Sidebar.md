@@ -6,8 +6,8 @@
 * [[Swagger Avocado]]
 * [[Swagger LintDiff]]
 * [[TypeSpec Validation]]
-* [SDK Validation](/Azure/azure-rest-api-specs/wiki/SDK-Validation-%E2%80%90-FAQ)
-* [SDK Breaking Change Review Workflow](/Azure/azure-rest-api-specs/wiki/SDK-Breaking-Change-Review-Workflow)
+* [[SDK Validation FAQ]]
+* [[SDK Breaking Change Review Workflow]]
 
 ## Engineering System
 * [PR Check Modernization](/Azure/azure-rest-api-specs/issues/32396)
