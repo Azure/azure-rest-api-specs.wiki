@@ -7,7 +7,7 @@
 * [[Swagger LintDiff]]
 * [[TypeSpec Validation]]
 * [[SDK Validation]]
-* [[SDK Breaking Change Review Workflow]]
+* [[SDK Breaking Changes]]
 
 ## Engineering System
 * [PR Check Modernization](/Azure/azure-rest-api-specs/issues/32396)
