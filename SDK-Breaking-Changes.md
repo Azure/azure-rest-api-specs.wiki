@@ -1,6 +1,14 @@
 | Short Link: | [aka.ms/azsdk/sdk-suppression](https://aka.ms/azsdk/sdk-suppression) |
 |--|--|
 
+# Table of Contents
+- [Overview](#overview)
+- [How to Suppress the SDK Breaking Changes](#how-to-suppress-the-sdk-breaking-changes)
+- [How Does the Suppression Work](#how-does-the-suppression-work)
+- [How to Get the Suppression Reviewed](#how-to-get-the-suppression-reviewed)
+
+## Overview
+
 When a specification pull request has breaking change for a specific SDK language, such as `Go`, the pull request will be labelled with "BreakingChange-Go-Sdk". According to [the design principles of Azure SDK](https://azure.github.io/azure-sdk/general_introduction.html#dependable), breaking changes are more harmful to a user’s experience than most new features and improvements are beneficial. Therefore, the pull request author will be strongly encouraged to update the API specification to remove the breaking changes for the SDK. If the breaking change cannot be mitigated by a specification change, the author will need to suppress the breaking changes and have the suppression reviewed. See the following section for details on how to suppress breaking changes.
 
 Once the suppression is added to the pull request, SDK reviewers will evaluate the suppressions and either provide feedback or approve the suppressions. When the suppressions have been approved, the SDK breaking change review is complete and the pull request can proceed to the next stage.
