@@ -2,11 +2,11 @@
 * [[Contributing]]
 
 ## Checks
+* [[SDK Breaking Changes]]
+* [[SDK Validation]]
 * [[Swagger Avocado]]
 * [[Swagger LintDiff]]
 * [[TypeSpec Validation]]
-* [[SDK Validation]]
-* [[SDK Breaking Changes]]
 
 ## Specs
 * [[Common Types]]
