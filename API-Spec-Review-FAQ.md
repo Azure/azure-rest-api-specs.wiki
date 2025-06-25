@@ -6,3 +6,4 @@ Answers to frequently asked questions in the [Api Spec Review](https://teams.mic
 | My PR is ready to review, will someone review it? | See the "Next steps to merge" comment in your PR and follow directions to ensure you're in the review queue. No need to post here. | 
 | API Doc Preview is broken | If the error message linked doesn't make sense, follow instructions at [Troubleshooting REST API documentation](https://eng.ms/docs/products/azure-developer-experience/design/api-docs-troubleshooting). API Doc Preview is not a required check so you can ignore the failure if it's not relevant to your documentation needs. |
 | My PR needs to be reviewed by the ARM team right now | PRs are generally reviewed in order of the ARM queue.  If you need special treatment, you can contact the ARM team:  https://aka.ms/armofficehoursinfo | 
+| I need a review to merge changes to a non-standard branch (e.g. not `main`, `RPSaaSMaster`, etc.) | Contact the owner of that branch. |
