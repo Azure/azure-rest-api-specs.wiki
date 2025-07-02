@@ -133,11 +133,6 @@ Sub-rule Syntax:
   - Allowed values: strings that matches the regex `/^azure(-[a-z]+){1,3}$/`
   - example: `azure-aaa-bbb-ccc`
 
-- **`@azure-tools/typespec-python.options.generate-test`**
-  - Allowed values: `true`
-
-- **`@azure-tools/typespec-python.options.generate-sample`**
-  - Allowed values: `true`
 
 ### Go Sub Rules
 > Please follow the below steps to configure. If you encounter any issues, please seek help in the <a href="https://teams.microsoft.com/l/channel/19%3A104f00188bb64ef48d1b4d94ccb7a361%40thread.skype/Language%20-%20Go?groupId=3e17dcb0-4257-4a30-b843-77f47f1d4121&tenantId=72f988bf-86f1-41af-91ab-2d7cd011db47" rel="noreferrer noopener" title="https://teams.microsoft.com/l/channel/19%3A104f00188bb64ef48d1b4d94ccb7a361%40thread.skype/Language%20-%20Go?groupId=3e17dcb0-4257-4a30-b843-77f47f1d4121&tenantId=72f988bf-86f1-41af-91ab-2d7cd011db47" target="_blank">go channel</a>
