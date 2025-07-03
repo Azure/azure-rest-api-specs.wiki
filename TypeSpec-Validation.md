@@ -95,7 +95,7 @@ Sub-rule Syntax:
   - Allowed values: `true`
 
 - **`@azure-tools/typespec-ts.options.package-dir`**
-  - Allowed values: strings that matches the regex `/^arm(?:-[a-z]+)+$/`
+  - Allowed values: strings that matches the regex `/^arm-[^\/]+$/`
   - example: `arm-aaa-bbb`
 
 - **`@azure-tools/typespec-ts.options.package-details.name`**
@@ -180,13 +180,31 @@ Sub-rule Syntax:
   - Allowed values: `true`
 
 ### Java Sub Rules
+
 > Please follow the below steps to configure. If you encounter any issues, please seek help in the <a href="https://teams.microsoft.com/l/channel/19%3A5e673e41085f4a7eaaf20823b85b2b53%40thread.skype/Language%20-%20Java?groupId=3e17dcb0-4257-4a30-b843-77f47f1d4121&tenantId=72f988bf-86f1-41af-91ab-2d7cd011db47" rel="noreferrer noopener" title="https://teams.microsoft.com/l/channel/19%3A5e673e41085f4a7eaaf20823b85b2b53%40thread.skype/Language%20-%20Java?groupId=3e17dcb0-4257-4a30-b843-77f47f1d4121&tenantId=72f988bf-86f1-41af-91ab-2d7cd011db47" target="_blank">java channel</a>
+
+#### Management Plane
+
+- **`@azure-tools/typespec-java.options.package-dir`**
+  - Allowed values: strings that matches the regex `/^azure-resourcemanager-[^\/]+$/`
+  - example: `azure-resourcemanager-servicename`
+
+- **`@azure-tools/typespec-java.options.namespace`**
+  - Allowed values: strings that matches the regex `/^com\.azure\.resourcemanager\.[^\.]+$/`
+  - example: `com.azure.resourcemanager.servicename`
+
+#### Data Plane
+
 - **`@azure-tools/typespec-java.options.package-dir`**
   - Allowed values: strings that matches the regex `/^azure(-\w+)+$/`
   - example: `azure-aaa`
+
 ### .Net Sub Rules
+
 > Please follow the below steps to configure. If you encounter any issues, please seek help in the <a href="https://teams.microsoft.com/l/channel/19%3A7b87fb348f224b37b6206fa9d89a105b%40thread.skype/Language%20-%20DotNet?groupId=3e17dcb0-4257-4a30-b843-77f47f1d4121&tenantId=72f988bf-86f1-41af-91ab-2d7cd011db47" rel="noreferrer noopener" title="https://teams.microsoft.com/l/channel/19%3A7b87fb348f224b37b6206fa9d89a105b%40thread.skype/Language%20-%20DotNet?groupId=3e17dcb0-4257-4a30-b843-77f47f1d4121&tenantId=72f988bf-86f1-41af-91ab-2d7cd011db47" target="_blank">.Net channel</a>
+
 #### Management Plane
+
 - **`@azure-tools/typespec-csharp.options.package-dir`**
   - Allowed values: strings that matches the regex `/^Azure\.ResourceManager\./`
   - example: `Azure.ResourceManager.AAA`
@@ -197,6 +215,7 @@ Sub-rule Syntax:
   - Allowed values: `true`
 
 #### Data Plane
+
 - **`@azure-tools/typespec-csharp.options.package-dir`**
   - Allowed values: strings that start with `Azure.`
   - example: `Azure.aaa`
