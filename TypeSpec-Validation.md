@@ -108,6 +108,8 @@ Sub-rule Syntax:
   - Allowed values: strings that matches the regex `/^\@azure\/arm(?:-[a-z]+)+$/`
   - example: `@azure/arm-aaa-bbb`
 
+> [Link to Management Plane contoso tspconfig sample](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.Management/tspconfig.yaml)
+
 #### Data Plane
 - **`@azure-tools/typespec-ts.options.package-dir`**
   - Allowed values: strings that matches the regex `/^(?:[a-z]+-)+rest$/`
@@ -116,6 +118,8 @@ Sub-rule Syntax:
 - **`@azure-tools/typespec-ts.options.package-details.name`**
   - Allowed values: strings that matches the regex `/^\@azure-rest\/[a-z]+(?:-[a-z]+)*$/`
   - example: `@azure-rest/aaa-bbb`
+
+> [Link to Data Plane contoso tspconfig sample](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contososervices/data-plane/Contoso.Widgets/tspconfig.yaml)
 
 ### Python Sub Rules
 > Please follow the below steps to configure. If you encounter any issues, please seek help in the <a href="https://teams.microsoft.com/l/channel/19%3A4175567f1e154a80ab5b88cbd22ea92f%40thread.skype/Language%20-%20Python%20-%20Reviews?groupId=3e17dcb0-4257-4a30-b843-77f47f1d4121&tenantId=72f988bf-86f1-41af-91ab-2d7cd011db47" rel="noreferrer noopener" title="https://teams.microsoft.com/l/channel/19%3A4175567f1e154a80ab5b88cbd22ea92f%40thread.skype/Language%20-%20Python%20-%20Reviews?groupId=3e17dcb0-4257-4a30-b843-77f47f1d4121&tenantId=72f988bf-86f1-41af-91ab-2d7cd011db47" target="_blank">python channel</a>
@@ -134,11 +138,14 @@ Sub-rule Syntax:
 - **`@azure-tools/typespec-python.options.generate-sample`**
   - Allowed values: `true`
 
+> [Link to Management Plane contoso tspconfig sample](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.Management/tspconfig.yaml)
+
 #### Data Plane
 - **`@azure-tools/typespec-python.options.package-dir`**
   - Allowed values: strings that matches the regex `/^azure(-[a-z]+){1,3}$/`
   - example: `azure-aaa-bbb-ccc`
 
+> [Link to Data Plane contoso tspconfig sample](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contososervices/data-plane/Contoso.Widgets/tspconfig.yaml)
 
 ### Go Sub Rules
 > Please follow the below steps to configure. If you encounter any issues, please seek help in the <a href="https://teams.microsoft.com/l/channel/19%3A104f00188bb64ef48d1b4d94ccb7a361%40thread.skype/Language%20-%20Go?groupId=3e17dcb0-4257-4a30-b843-77f47f1d4121&tenantId=72f988bf-86f1-41af-91ab-2d7cd011db47" rel="noreferrer noopener" title="https://teams.microsoft.com/l/channel/19%3A104f00188bb64ef48d1b4d94ccb7a361%40thread.skype/Language%20-%20Go?groupId=3e17dcb0-4257-4a30-b843-77f47f1d4121&tenantId=72f988bf-86f1-41af-91ab-2d7cd011db47" target="_blank">go channel</a>
@@ -170,6 +177,8 @@ Sub-rule Syntax:
 - **`@azure-tools/typespec-go.options.inject-spans`**
   - Allowed values: `true`
 
+> [Link to Management Plane contoso tspconfig sample](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.Management/tspconfig.yaml)
+
 #### Data Plane
 - **`@azure-tools/typespec-go.options.package-dir`**
   - Allowed values: strings that matches the regex `/^az.*$/`
@@ -185,6 +194,8 @@ Sub-rule Syntax:
 - **`@azure-tools/typespec-go.options.inject-spans`**
   - Allowed values: `true`
 
+> [Link to Data Plane contoso tspconfig sample](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contososervices/data-plane/Contoso.Widgets/tspconfig.yaml)
+
 ### Java Sub Rules
 
 > Please follow the below steps to configure. If you encounter any issues, please seek help in the <a href="https://teams.microsoft.com/l/channel/19%3A5e673e41085f4a7eaaf20823b85b2b53%40thread.skype/Language%20-%20Java?groupId=3e17dcb0-4257-4a30-b843-77f47f1d4121&tenantId=72f988bf-86f1-41af-91ab-2d7cd011db47" rel="noreferrer noopener" title="https://teams.microsoft.com/l/channel/19%3A5e673e41085f4a7eaaf20823b85b2b53%40thread.skype/Language%20-%20Java?groupId=3e17dcb0-4257-4a30-b843-77f47f1d4121&tenantId=72f988bf-86f1-41af-91ab-2d7cd011db47" target="_blank">java channel</a>
@@ -199,11 +210,15 @@ Sub-rule Syntax:
   - Allowed values: strings that matches the regex `/^com\.azure\.resourcemanager\.[^\.]+$/`
   - example: `com.azure.resourcemanager.servicename`
 
+> [Link to Management Plane contoso tspconfig sample](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.Management/tspconfig.yaml)
+
 #### Data Plane
 
 - **`@azure-tools/typespec-java.options.package-dir`**
   - Allowed values: strings that matches the regex `/^azure(-\w+)+$/`
   - example: `azure-aaa`
+
+> [Link to Data Plane contoso tspconfig sample](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contososervices/data-plane/Contoso.Widgets/tspconfig.yaml)
 
 ### .Net Sub Rules
 
@@ -220,6 +235,8 @@ Sub-rule Syntax:
 - **`@azure-tools/typespec-csharp.options.clear-output-folder`**
   - Allowed values: `true`
 
+> [Link to Management Plane contoso tspconfig sample](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.Management/tspconfig.yaml)
+
 #### Data Plane
 
 - **`@azure-tools/typespec-csharp.options.package-dir`**
@@ -230,3 +247,5 @@ Sub-rule Syntax:
   - example: `package-dir`, `Azure.aaa`
 - **`@azure-tools/typespec-csharp.options.clear-output-folder`**
   - Allowed values: `true`
+
+> [Link to Data Plane contoso tspconfig sample](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contososervices/data-plane/Contoso.Widgets/tspconfig.yaml)
