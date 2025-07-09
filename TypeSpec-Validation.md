@@ -97,55 +97,47 @@ Sub-rule Syntax:
 ### JavaScript Sub Rules
 > Please follow the below steps to configure. If you encounter any issues, please seek help in the <a href="https://teams.microsoft.com/l/channel/19%3A408c5f1322ee4303b02b5da9c5ff6137%40thread.skype/Language%20-%20JavaScript%20-%20Reviews?groupId=3e17dcb0-4257-4a30-b843-77f47f1d4121&tenantId=72f988bf-86f1-41af-91ab-2d7cd011db47" rel="noreferrer noopener" title="https://teams.microsoft.com/l/channel/19%3a408c5f1322ee4303b02b5da9c5ff6137%40thread.skype/language%20-%20javascript%20-%20reviews?groupid=3e17dcb0-4257-4a30-b843-77f47f1d4121&tenantid=72f988bf-86f1-41af-91ab-2d7cd011db47" target="_blank">JS channel</a>
 #### Management Plane
-- **`@azure-tools/typespec-ts.options.experimental-extensible-enums`**
+- [**`@azure-tools/typespec-ts.options.experimental-extensible-enums`**](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.Management/tspconfig.yaml#L32)
   - Allowed values: `true`
 
-- **`@azure-tools/typespec-ts.options.package-dir`**
+- [**`@azure-tools/typespec-ts.options.package-dir`**](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.Management/tspconfig.yaml#L30)
   - Allowed values: strings that matches the regex `/^arm-[^\/]+$/`
   - example: `arm-aaa-bbb`
 
-- **`@azure-tools/typespec-ts.options.package-details.name`**
+- [**`@azure-tools/typespec-ts.options.package-details.name`**](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.Management/tspconfig.yaml#L34)
   - Allowed values: strings that matches the regex `/^\@azure\/arm(?:-[a-z]+)+$/`
   - example: `@azure/arm-aaa-bbb`
 
-> [Link to Management Plane contoso tspconfig sample](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.Management/tspconfig.yaml#L29)
-
 #### Data Plane
-- **`@azure-tools/typespec-ts.options.package-dir`**
+- [**`@azure-tools/typespec-ts.options.package-dir`**](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.WidgetManager/tspconfig.yaml#L33)
   - Allowed values: strings that matches the regex `/^(?:[a-z]+-)+rest$/`
   - example: `arm-aaa-rest`
 
-- **`@azure-tools/typespec-ts.options.package-details.name`**
+- [**`@azure-tools/typespec-ts.options.package-details.name`**](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.WidgetManager/tspconfig.yaml#L35)
   - Allowed values: strings that matches the regex `/^\@azure-rest\/[a-z]+(?:-[a-z]+)*$/`
   - example: `@azure-rest/aaa-bbb`
-
-> [Link to Data Plane contoso tspconfig sample](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.WidgetManager/tspconfig.yaml#L32)
 
 ### Python Sub Rules
 > Please follow the below steps to configure. If you encounter any issues, please seek help in the <a href="https://teams.microsoft.com/l/channel/19%3A4175567f1e154a80ab5b88cbd22ea92f%40thread.skype/Language%20-%20Python%20-%20Reviews?groupId=3e17dcb0-4257-4a30-b843-77f47f1d4121&tenantId=72f988bf-86f1-41af-91ab-2d7cd011db47" rel="noreferrer noopener" title="https://teams.microsoft.com/l/channel/19%3A4175567f1e154a80ab5b88cbd22ea92f%40thread.skype/Language%20-%20Python%20-%20Reviews?groupId=3e17dcb0-4257-4a30-b843-77f47f1d4121&tenantId=72f988bf-86f1-41af-91ab-2d7cd011db47" target="_blank">python channel</a>
 #### Management Plane
-- **`@azure-tools/typespec-python.options.package-dir`**
+- [**`@azure-tools/typespec-python.options.package-dir`**](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.Management/tspconfig.yaml#L19)
   - Allowed values: strings that matches the regex `/^azure-mgmt(-[a-z]+){1,2}$/`
   - example: `azure-mgmt-aaa`
 
-- **`@azure-tools/typespec-python.options.namespace`**
+- [**`@azure-tools/typespec-python.options.namespace`**](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.Management/tspconfig.yaml#L20)
   - Allowed values: strings that matches the regex `/^azure\.mgmt(\.[a-z]+){1,2}$/`
   - example: `azure.mgmt.aaa`
 
-- **`@azure-tools/typespec-python.options.generate-test`**
+- [**`@azure-tools/typespec-python.options.generate-test`**](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.Management/tspconfig.yaml#L21)
   - Allowed values: `true`
 
-- **`@azure-tools/typespec-python.options.generate-sample`**
+- [**`@azure-tools/typespec-python.options.generate-sample`**](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.Management/tspconfig.yaml#L22)
   - Allowed values: `true`
-
-> [Link to Management Plane contoso tspconfig sample](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.Management/tspconfig.yaml#L18)
 
 #### Data Plane
-- **`@azure-tools/typespec-python.options.package-dir`**
+- [**`@azure-tools/typespec-python.options.package-dir`**](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.WidgetManager/tspconfig.yaml#L18)
   - Allowed values: strings that matches the regex `/^azure(-[a-z]+){1,3}$/`
   - example: `azure-aaa-bbb-ccc`
-
-> [Link to Data Plane contoso tspconfig sample](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.WidgetManager/tspconfig.yaml#L17)
 
 ### Go Sub Rules
 > Please follow the below steps to configure. If you encounter any issues, please seek help in the <a href="https://teams.microsoft.com/l/channel/19%3A104f00188bb64ef48d1b4d94ccb7a361%40thread.skype/Language%20-%20Go?groupId=3e17dcb0-4257-4a30-b843-77f47f1d4121&tenantId=72f988bf-86f1-41af-91ab-2d7cd011db47" rel="noreferrer noopener" title="https://teams.microsoft.com/l/channel/19%3A104f00188bb64ef48d1b4d94ccb7a361%40thread.skype/Language%20-%20Go?groupId=3e17dcb0-4257-4a30-b843-77f47f1d4121&tenantId=72f988bf-86f1-41af-91ab-2d7cd011db47" target="_blank">go channel</a>
