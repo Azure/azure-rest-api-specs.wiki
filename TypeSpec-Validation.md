@@ -142,51 +142,47 @@ Sub-rule Syntax:
 ### Go Sub Rules
 > Please follow the below steps to configure. If you encounter any issues, please seek help in the <a href="https://teams.microsoft.com/l/channel/19%3A104f00188bb64ef48d1b4d94ccb7a361%40thread.skype/Language%20-%20Go?groupId=3e17dcb0-4257-4a30-b843-77f47f1d4121&tenantId=72f988bf-86f1-41af-91ab-2d7cd011db47" rel="noreferrer noopener" title="https://teams.microsoft.com/l/channel/19%3A104f00188bb64ef48d1b4d94ccb7a361%40thread.skype/Language%20-%20Go?groupId=3e17dcb0-4257-4a30-b843-77f47f1d4121&tenantId=72f988bf-86f1-41af-91ab-2d7cd011db47" target="_blank">go channel</a>
 #### Management Plane
-- **`@azure-tools/typespec-go.options.service-dir`**
+- [**`@azure-tools/typespec-go.options.service-dir`**](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.Management/tspconfig.yaml#L36)
   - Allowed values: strings that matches the regex `/^sdk\/resourcemanager\/[^\/]*$/`
   - example: `sdk/resourcemanager/aaa`
 
-- **`@azure-tools/typespec-go.options.package-dir`**
+- [**`@azure-tools/typespec-go.options.package-dir`**](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.Management/tspconfig.yaml#L37)
   - Allowed values: strings that matches the regex `/^arm[^\/]*$/`
   - example: `armaaa`
 
-- **`@azure-tools/typespec-go.options.module`**
+- [**`@azure-tools/typespec-go.options.module`**](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.Management/tspconfig.yaml#L38)
   - Allowed values: strings that matches the regex `github.com/Azure/azure-sdk-for-go/{service-dir}/{package-dir}`
   - example: `github.com/Azure/azure-sdk-for-go/{service-dir}/{package-dir}`
 
-- **`@azure-tools/typespec-go.options.fix-const-stuttering`**
+- [**`@azure-tools/typespec-go.options.fix-const-stuttering`**](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.Management/tspconfig.yaml#L39)
   - Allowed values: `true`
 
-- **`@azure-tools/typespec-go.options.generate-samples`**
+- [**`@azure-tools/typespec-go.options.generate-samples`**](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.Management/tspconfig.yaml#L41)
   - Allowed values: `true`
 
-- **`@azure-tools/typespec-go.options.generate-fakes`**
+- [**`@azure-tools/typespec-go.options.generate-fakes`**](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.Management/tspconfig.yaml#L42)
   - Allowed values: `true`
 
-- **`@azure-tools/typespec-go.options.head-as-boolean`**
+- [**`@azure-tools/typespec-go.options.head-as-boolean`**](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.Management/tspconfig.yaml#L43)
   - Allowed values: `true`
 
-- **`@azure-tools/typespec-go.options.inject-spans`**
+- [**`@azure-tools/typespec-go.options.inject-spans`**](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.Management/tspconfig.yaml#L44)
   - Allowed values: `true`
-
-> [Link to Management Plane contoso tspconfig sample](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.Management/tspconfig.yaml#L35)
 
 #### Data Plane
-- **`@azure-tools/typespec-go.options.package-dir`**
+- [**`@azure-tools/typespec-go.options.package-dir`**](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.WidgetManager/tspconfig.yaml#L44)
   - Allowed values: strings that matches the regex `/^az.*$/`
   - example: `az1/2/3`
 
-- **`@azure-tools/typespec-go.options.module`**
+- [**`@azure-tools/typespec-go.options.module`**](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.WidgetManager/tspconfig.yaml#L42)
   - Allowed values: strings that matches the regex `/^github.com/Azure/azure-sdk-for-go/.*$/` or `undefined`
   - example: `github.com/Azure/azure-sdk-for-go/aaa`, `undefined`
 
-- **`@azure-tools/typespec-go.options.generate-fakes`**
+- [**`@azure-tools/typespec-go.options.generate-fakes`**](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.WidgetManager/tspconfig.yaml#L46)
   - Allowed values: `true`
 
-- **`@azure-tools/typespec-go.options.inject-spans`**
+- [**`@azure-tools/typespec-go.options.inject-spans`**](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.WidgetManager/tspconfig.yaml#L47)
   - Allowed values: `true`
-
-> [Link to Data Plane contoso tspconfig sample](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.WidgetManager/tspconfig.yaml#L41)
 
 ### Java Sub Rules
 
@@ -194,23 +190,19 @@ Sub-rule Syntax:
 
 #### Management Plane
 
-- **`@azure-tools/typespec-java.options.package-dir`**
+- [**`@azure-tools/typespec-java.options.package-dir`**](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.Management/tspconfig.yaml#L25)
   - Allowed values: strings that matches the regex `/^azure-resourcemanager-[^\/]+$/`
   - example: `azure-resourcemanager-servicename`
 
-- **`@azure-tools/typespec-java.options.namespace`**
+- [**`@azure-tools/typespec-java.options.namespace`**](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.Management/tspconfig.yaml#L26)
   - Allowed values: strings that matches the regex `/^com\.azure\.resourcemanager\.[^\.]+$/`
   - example: `com.azure.resourcemanager.servicename`
 
-> [Link to Management Plane contoso tspconfig sample](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.Management/tspconfig.yaml#L24)
-
 #### Data Plane
 
-- **`@azure-tools/typespec-java.options.package-dir`**
+- [**`@azure-tools/typespec-java.options.package-dir`**](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.WidgetManager/tspconfig.yaml#L38)
   - Allowed values: strings that matches the regex `/^azure(-\w+)+$/`
   - example: `azure-aaa`
-
-> [Link to Data Plane contoso tspconfig sample](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.WidgetManager/tspconfig.yaml#L37)
 
 ### .Net Sub Rules
 
@@ -218,26 +210,22 @@ Sub-rule Syntax:
 
 #### Management Plane
 
-- **`@azure-tools/typespec-csharp.options.package-dir`**
+- [**`@azure-tools/typespec-csharp.options.package-dir`**](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.Management/tspconfig.yaml#L14)
   - Allowed values: strings that matches the regex `/^Azure\.ResourceManager\./`
   - example: `Azure.ResourceManager.AAA`
-- **`@azure-tools/typespec-csharp.options.namespace`**
+- [**`@azure-tools/typespec-csharp.options.namespace`**](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.Management/tspconfig.yaml#L17)
   - Allowed values: `package-dir` or `{package-dir}`
   - example: `package-dir`, `Azure.ResourceManager.AAA`
-- **`@azure-tools/typespec-csharp.options.clear-output-folder`**
+- [**`@azure-tools/typespec-csharp.options.clear-output-folder`**](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.Management/tspconfig.yaml#L15)
   - Allowed values: `true`
-
-> [Link to Management Plane contoso tspconfig sample](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.Management/tspconfig.yaml#L12)
 
 #### Data Plane
 
-- **`@azure-tools/typespec-csharp.options.package-dir`**
+- [**`@azure-tools/typespec-csharp.options.package-dir`**](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.WidgetManager/tspconfig.yaml#L24)
   - Allowed values: strings that start with `Azure.`
   - example: `Azure.aaa`
-- **`@azure-tools/typespec-csharp.options.namespace`**
+- [**`@azure-tools/typespec-csharp.options.namespace`**](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.WidgetManager/tspconfig.yaml#L26)
   - Allowed values: `package-dir` or `{package-dir}`
   - example: `package-dir`, `Azure.aaa`
-- **`@azure-tools/typespec-csharp.options.clear-output-folder`**
+- [**`@azure-tools/typespec-csharp.options.clear-output-folder`**](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.WidgetManager/tspconfig.yaml#L25)
   - Allowed values: `true`
-
-> [Link to Data Plane contoso tspconfig sample](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.WidgetManager/tspconfig.yaml#L23)
