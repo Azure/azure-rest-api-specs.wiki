@@ -1,6 +1,7 @@
 | Short Link: | [aka.ms/azsdk/sdk-automation-faq](https://aka.ms/azsdk/sdk-automation-faq) |
 |--|--|
 # Table of Contents
+- [How to Re-run SDK Validation Checks](#how-to-re-run-sdk-validation-checks)
 - [How to Download the Generated Artifacts](#how-to-download-the-generated-artifacts)
   - [Prerequisites](#prerequisites)
   - [Steps to Download Artifacts](#steps-to-download-artifacts)
@@ -12,6 +13,11 @@
    - [Error Pattern: `import-not-found`](#error-pattern-import-not-found)
 - [.NET SDK Generation Error Fix Guidance](#net-sdk-generation-error-fix-guidance)
   - [How to Fix Naming Violations for Management Plane SDK](#how-to-fix-naming-violations-for-management-plane-sdk)
+
+## How to Re-run SDK Validation Checks
+
+To trigger a re-run of a specific SDK Validation check, add a comment in the format: `/azp run SDK Validation - {Language}`
+For example, commenting `/azp run SDK Validation - Go` will initiate a new run of the "SDK Validation - Go" check.
 
 ## How to Download the Generated Artifacts
 
