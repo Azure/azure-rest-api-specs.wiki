@@ -4,11 +4,11 @@
 - [Validation Rule Suppression](#validation-rule-suppression)
 - [Rules](#rules)
   - [SdkTspConfigValidation](#SdkTspConfigValidation)
-    - [JavaScript Sub Rules](#JavaScript-Sub-Rules)
-    - [Python Sub Rules](#Python-Sub-Rules)
-    - [Go Sub Rules](#Go-Sub-Rules)
-    - [Java Sub Rules](#Java-Sub-Rules)
-    - [.Net Sub Rules](#Net-Sub-Rules)
+    - [JavaScript](#JavaScript-Sub-Rules)
+    - [Python](#Python-Sub-Rules)
+    - [Go](#Go-Sub-Rules)
+    - [Java](#Java-Sub-Rules)
+    - [.Net](#Net-Sub-Rules)
 
 # Running Locally
 To ensure you see the same results from TypeSpecValidation in your PR check and `tsv` on your local machine:
