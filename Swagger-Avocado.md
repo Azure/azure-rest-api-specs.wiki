@@ -19,7 +19,7 @@ $ npx avocado --excludePaths common-types -d specification/contosowidgetmanager
 Workaround is for PR reviewer to apply label `Approved-Avocado` until tool issues are fixed.
 
 1. [Allow specs with readme.md in sub-folders under resource-manager](https://github.com/Azure/azure-rest-api-specs/issues/32445)
-2. [Fails on "missing APIs in default tag" even if they have been deprecated and/or removed](https://github.com/Azure/avocado/issues/150)
+2. [[MISSING_APIS_IN_DEFAULT_TAG] False positive on deprecated APIs](https://github.com/Azure/avocado/issues/150)
 
 
 # Future Plans
