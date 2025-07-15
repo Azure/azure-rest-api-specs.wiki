@@ -96,8 +96,8 @@ The use of `Record<unknown>` in TypeSpec is discouraged, and there is a TypeSpec
 ## `ProvisioningStateMustBeReadOnly`
 The root cause is bugs in `azure-openapi-validator` and `oav`:
 
-https://github.com/Azure/azure-openapi-validator/issues/637
-https://github.com/Azure/oav/issues/848
+- https://github.com/Azure/azure-openapi-validator/issues/637
+- https://github.com/Azure/oav/issues/848
 
 The recommended workaround is to add `use-read-only-status-schema: true` to your `tspconfig.yaml`.
 
