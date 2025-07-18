@@ -5,7 +5,7 @@ This document provides guidance for service teams on how to handle version unifo
 
 ## What is a Version Uniform Violation?
 
-A version uniform violation occurs when a service's `readme.md` file contains multiple API versions of Swagger files within its default tag. This violates the [uniform versioning principle](./uniform-versioning.md), which requires that all components of a service version uniformly.
+A version uniform violation occurs when a service's `readme.md` file contains multiple API versions of Swagger files within its default tag. This violates the [uniform versioning principle](https://aka.ms/azsdk/uniform-versioning), which requires that all components of a service version uniformly.
 
 ### Example of a Version Uniform Violation
 
