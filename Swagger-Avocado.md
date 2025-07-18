@@ -35,7 +35,7 @@ Rule [MULTIPLE_API_VERSION](https://github.com/Azure/avocado?tab=readme-ov-file#
 If your PR is blocked due to this error, and your spec has always shipped multiple API versions in your default tag:
 
 1. Add label `Approved-Avocado`, plus a comment explaining why you need to suppress this.
-2. In parallel, contact @qiaozha to discuss long-term plans to address this for your spec.
+2. In parallel, contact [@qiaozha](https://github.com/qiaozha) to discuss long-term plans to address this for your spec.
 
 # Future Plans
 * Move code for check and package to specs repo (https://github.com/Azure/azure-rest-api-specs/issues/32398)
