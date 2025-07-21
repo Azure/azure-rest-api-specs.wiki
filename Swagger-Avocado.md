@@ -30,12 +30,11 @@ Workaround is for PR reviewer to apply label `Approved-Avocado` until tool issue
 2. [[MISSING_APIS_IN_DEFAULT_TAG] False positive on deprecated APIs](https://github.com/Azure/avocado/issues/150)
 
 ## MULTIPLE_API_VERSION
-Rule [MULTIPLE_API_VERSION](https://github.com/Azure/avocado?tab=readme-ov-file#multiple_api_version) was changed from a warning to an error on 7/1/2025: https://github.com/Azure/avocado/pull/157.
+Rule [MULTIPLE_API_VERSION](https://github.com/Azure/avocado?tab=readme-ov-file#multiple_api_version) was changed from a warning to an error on 7/1/2025. As this issue is a blocker to TypeSpec conversion which is an Azure wide effort to drive the API first design pattern among all Azure services.
 
-If your PR is blocked due to this error, and your spec has always shipped multiple API versions in your default tag:
+If your PR is blocked due to this error, please check out this [Version Uniform Violation Guide](https://github.com/Azure/azure-rest-api-specs/wiki/Version-Uniform-Violation-Guide) wiki on how to resolve this.
 
-1. Add label `Approved-Avocado`, plus a comment explaining why you need to suppress this.
-2. In parallel, contact [@qiaozha](https://github.com/qiaozha) to discuss long-term plans to address this for your spec.
+Please check with @qiaozha to see if your service can have one-time suppression if you are not sure.
 
 # Future Plans
 * Move code for check and package to specs repo (https://github.com/Azure/azure-rest-api-specs/issues/32398)
