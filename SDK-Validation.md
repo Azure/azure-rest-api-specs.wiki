@@ -22,7 +22,7 @@ For example, commenting `/azp run SDK Validation - Go` will initiate a new run o
 
 ## How to Re-evaluate `SDK Validation Status` Check
 
-Re-running any `SDK Validation` checks will automatically re-evaluate the `SDK Validation Status` check. If you don't see any `SDK Validation - {Language}` checks in your PR's checklist, it means you don't have the required permission to trigger them. Refer to the instructions at https://aka.ms/azsdk/access to get the necessary write access. Additionally, make sure your membership in both the `Azure` and `Microsoft` GitHub organization is set to ~~public~~.
+Re-running any `SDK Validation` checks will automatically re-evaluate the `SDK Validation Status` check. If you don't see any `SDK Validation - {Language}` checks in your PR's checklist, it means you don't have the required permission to trigger them. Refer to the instructions at https://aka.ms/azsdk/access to get the necessary write access. Additionally, make sure your membership in both the `Azure` and `Microsoft` GitHub organization is set to _public_.
 
 ## How to Download the Generated Artifacts
 
