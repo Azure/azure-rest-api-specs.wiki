@@ -2,6 +2,7 @@
 |--|--|
 # Table of Contents
 - [How to Re-run SDK Validation Checks](#how-to-re-run-sdk-validation-checks)
+- [How to Re-evaluate `SDK Validation Status` Check](#how-to-re-evaluate-sdk-validation-status-check)
 - [How to Download the Generated Artifacts](#how-to-download-the-generated-artifacts)
   - [Prerequisites](#prerequisites)
   - [Steps to Download Artifacts](#steps-to-download-artifacts)
@@ -18,6 +19,10 @@
 
 To trigger a re-run of a specific SDK Validation check, add a comment in the format: `/azp run SDK Validation - {Language}`
 For example, commenting `/azp run SDK Validation - Go` will initiate a new run of the "SDK Validation - Go" check.
+
+## How to Re-evaluate `SDK Validation Status` Check
+
+Re-running any `SDK Validation` checks will automatically re-evaluate the `SDK Validation Status` check. If you don't see any `SDK Validation - {Language}` checks in your PR's checklist, it means you don't have the required permission to trigger them. Refer to the instructions at https://aka.ms/azsdk/access to get the necessary write access.
 
 ## How to Download the Generated Artifacts
 
