@@ -11,3 +11,5 @@ Answers to frequently asked questions in the [Api Spec Review](https://teams.mic
 | I need to set up suppressions for LintDiff violations in my PR | See [Adding Scoped Suppressions](https://github.com/Azure/azure-rest-api-specs/wiki/Swagger-LintDiff) | 
 | I have specific questions about the inner workings of ARM, testing changes to APIs, or rollout/release schedules | Talk to the ARM team: https://aka.ms/armofficehoursinfo |
 | I see an Avocado error `MULTIPLE_API_VERSION` | There is a coordinated effort to fix this. Reach out to the relevant parties. [This PR](https://github.com/Azure/avocado/pull/157) gives more context on why this was upgraded to an error. If relevant parties agree, the PR can be unblocked by adding the `Approved-Avocado` label to the PR. |
+| I merged a PR, when does the REST API documentation update on the Learn site? | Docs are published every week on Tuesdays | 
+
