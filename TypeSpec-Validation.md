@@ -157,7 +157,7 @@ Sub-rule Syntax:
   - example: `github.com/Azure/azure-sdk-for-go/{service-dir}/{package-dir}`
 
 - [**`@azure-tools/typespec-go.options.fix-const-stuttering`**](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.Management/tspconfig.yaml#L39)
-  - Allowed values: `true`
+  - Allowed values: `true` or `false`
 
 - [**`@azure-tools/typespec-go.options.generate-samples`**](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.Management/tspconfig.yaml#L41)
   - Allowed values: `true`
