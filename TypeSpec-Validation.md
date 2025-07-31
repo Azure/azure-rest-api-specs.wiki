@@ -156,9 +156,6 @@ Sub-rule Syntax:
   - Allowed values: strings that matches the regex `github.com/Azure/azure-sdk-for-go/{service-dir}/{package-dir}`
   - example: `github.com/Azure/azure-sdk-for-go/{service-dir}/{package-dir}`
 
-- [**`@azure-tools/typespec-go.options.fix-const-stuttering`**](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.Management/tspconfig.yaml#L39)
-  - Allowed values: `true` or `false`
-
 - [**`@azure-tools/typespec-go.options.generate-samples`**](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.Management/tspconfig.yaml#L41)
   - Allowed values: `true`
 
@@ -179,9 +176,6 @@ Sub-rule Syntax:
 - [**`@azure-tools/typespec-go.options.module`**](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.WidgetManager/tspconfig.yaml#L42)
   - Allowed values: strings that matches the regex `/^github.com/Azure/azure-sdk-for-go/.*$/` or `undefined`
   - example: `github.com/Azure/azure-sdk-for-go/aaa`, `undefined`
-
-- [**`@azure-tools/typespec-go.options.generate-fakes`**](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.WidgetManager/tspconfig.yaml#L46)
-  - Allowed values: `true` or `false`
 
 - [**`@azure-tools/typespec-go.options.inject-spans`**](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.WidgetManager/tspconfig.yaml#L47)
   - Allowed values: `true`
