@@ -181,7 +181,7 @@ Sub-rule Syntax:
   - example: `github.com/Azure/azure-sdk-for-go/aaa`, `undefined`
 
 - [**`@azure-tools/typespec-go.options.generate-fakes`**](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.WidgetManager/tspconfig.yaml#L46)
-  - Allowed values: `true`
+  - Allowed values: `true` or `false`
 
 - [**`@azure-tools/typespec-go.options.inject-spans`**](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.WidgetManager/tspconfig.yaml#L47)
   - Allowed values: `true`
