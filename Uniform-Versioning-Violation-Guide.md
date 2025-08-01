@@ -147,7 +147,7 @@ We will reach out to service teams that have provided an ETA but have taken no a
 For assistance or guidance on the EngSys tooling, please contact:
 - @mikeharder
 
-For assistance or guidance on resolving version uniform violations, please contact:
+For assistance or guidance on resolving uniform versioning violations, please contact:
 - @qiaozha
 - @JeffreyRichter
 
