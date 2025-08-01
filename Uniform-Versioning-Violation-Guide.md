@@ -1,13 +1,13 @@
 
-# Version Uniform Violation Guide
+# Uniform Versioning Violation Guide
 
-This document provides guidance for service teams on how to handle version uniform violations.
+This document provides guidance for service teams on how to handle uniform versioning violations.
 
-## What is a Version Uniform Violation?
+## What is a Uniform Versioning Violation?
 
-A version uniform violation occurs when a service's `readme.md` file contains multiple API versions of Swagger files within its default tag. This violates the [uniform versioning principle](https://aka.ms/azsdk/uniform-versioning), which requires that all components of a service version uniformly.
+A uniform versioning violation occurs when a service's `readme.md` file contains multiple API versions of Swagger files within its default tag. This violates the [uniform versioning principle](https://aka.ms/azsdk/uniform-versioning), which requires that all components of a service version uniformly.
 
-### Example of a Version Uniform Violation
+### Example of a Uniform Versioning Violation
 
 Below is an example from the Compute service where the default tag `package-2025-03-01` contains five different Swagger files with five different API versions:
 
@@ -35,7 +35,7 @@ input-file:
 ~~~
 
 
-## How to Resolve Version Uniform Violations
+## How to Resolve Uniform Versioning Violations
 
 To completely resolve this violation, you have two options:
 
@@ -100,18 +100,18 @@ specification/
 
 ## CI Validation 
 
-We have enabled a Swagger-Avocado error check [`MULTIPLE_API_VERSION`](https://github.com/azure/avocado?tab=readme-ov-file#multiple_api_version) in the specification PR CI pipeline. This check prevents new specifications from introducing version uniform violations early in the development process.
+We have enabled a Swagger-Avocado error check [`MULTIPLE_API_VERSION`](https://github.com/azure/avocado?tab=readme-ov-file#multiple_api_version) in the specification PR CI pipeline. This check prevents new specifications from introducing uniform versioning violations early in the development process.
 
-## How to Suppress Version Uniform Violations
+## How to Suppress Uniform Versioning Violations
 
 ⚠️ **Important:** We strongly encourage you to contact us as soon as possible when you encounter this error in your PR to avoid being blocked in the subsequent SDK release process.
 
-We understand that some services may have historical version uniform issues that require significant effort to resolve. We provide both one-time and permanent suppression options to unblock PRs while working toward resolution.
+We understand that some services may have historical uniform versioning issues that require significant effort to resolve. We provide both one-time and permanent suppression options to unblock PRs while working toward resolution.
 
 ### One-Time Suppression
 
 You can add the `Approved-Avocado` label to your PR to bypass this check, but this is only allowed if:
-- There is an ongoing discussion about resolving the version uniform issue within your service
+- There is an ongoing discussion about resolving the uniform versioning issue within your service
 - You have a clear plan and timeline for resolution
 
 **If you are unaware of any ongoing discussions about this issue, please reach out to us immediately!**
@@ -132,14 +132,14 @@ suppression:
 
 ## SDK Release Impact
 
-⚠️ **Important:**  We will block all language SDK releases for services that do not take action to resolve version uniform violations. 
+⚠️ **Important:**  We will block all Azure SDK releases for all languages for services that do not take action to resolve uniform versioning violations. 
 
 ## ETA Follow-up
 
 We will reach out to service teams that have provided an ETA but have taken no action when the deadline is reached. Regular follow-ups ensure:
 
 - Accountability for resolution commitments
-- Timely resolution of version uniform issues
+- Timely resolution of uniform versioning issues
 - Continuous improvement in API specification quality
 
 ## Getting Help
@@ -151,7 +151,7 @@ For assistance or guidance on resolving version uniform violations, please conta
 - @qiaozha
 - @JeffreyRichter
 
-For assistance or guidance on the SDK release, please contact:
+For assistance or guidance on the subsequent Azure SDK releases, please contact:
 - @josefree
 
 You can also:
