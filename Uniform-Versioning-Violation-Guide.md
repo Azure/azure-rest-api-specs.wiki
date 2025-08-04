@@ -144,20 +144,7 @@ We will reach out to service teams that have provided an ETA but have taken no a
 
 ## Getting Help
 
-For assistance or guidance on the EngSys tooling, please contact:
-- @mikeharder
-
-For assistance or guidance on resolving uniform versioning violations, please contact:
-- @qiaozha
-- @JeffreyRichter
-
-For assistance or guidance on the subsequent Azure SDK releases, please contact:
-- @josefree
-
-You can also:
-- Create an issue in the [azure-rest-api-specs repository](https://github.com/Azure/azure-rest-api-specs/issues)
-- Reach out via Teams or email for urgent matters
-- Review the [uniform versioning documentation](https://aka.ms/azsdk/uniform-versioning) for detailed guidelines
+For assistance or guidance on resolving uniform versioning violations, please contact azversioning@service.microsoft.com
 
 ## Related Documentation
 
