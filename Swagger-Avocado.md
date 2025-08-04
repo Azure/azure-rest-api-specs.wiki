@@ -32,7 +32,7 @@ Workaround is for PR reviewer to apply label `Approved-Avocado` until tool issue
 ## MULTIPLE_API_VERSION
 Rule [MULTIPLE_API_VERSION](https://github.com/Azure/avocado?tab=readme-ov-file#multiple_api_version) was changed from a warning to an error on 7/1/2025. As this issue is a blocker to TypeSpec conversion which is an Azure wide effort to drive the API first design pattern among all Azure services.
 
-If your PR is blocked due to this error, please check out this [Version Uniform Violation Guide](https://github.com/Azure/azure-rest-api-specs/wiki/Version-Uniform-Violation-Guide) wiki on how to resolve this.
+If your PR is blocked due to this error, please check out this [Uniform Versioning Violation Guide](https://github.com/Azure/azure-rest-api-specs/wiki/Uniform-Versioning-Violation-Guide) wiki on how to resolve this.
 
 Please check with @qiaozha to see if your service can have one-time suppression if you are not sure.
 
