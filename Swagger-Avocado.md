@@ -34,7 +34,7 @@ Rule [MULTIPLE_API_VERSION](https://github.com/Azure/avocado?tab=readme-ov-file#
 
 If your PR is blocked due to this error, please check out this [Uniform Versioning Violation Guide](https://github.com/Azure/azure-rest-api-specs/wiki/Uniform-Versioning-Violation-Guide) wiki on how to resolve this.
 
-Please check with azversioning@microsoft.com to see if your service can have one-time suppression if you are not sure.
+Please check with azversioning@service.microsoft.com to see if your service can have one-time suppression if you are not sure.
 
 # Future Plans
 * Move code for check and package to specs repo (https://github.com/Azure/azure-rest-api-specs/issues/32398)
