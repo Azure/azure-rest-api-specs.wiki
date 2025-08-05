@@ -106,7 +106,7 @@ We have enabled a Swagger-Avocado error check [`MULTIPLE_API_VERSION`](https://g
 
 ⚠️ **Important:** We strongly encourage you to contact us as soon as possible when you encounter this error in your PR to avoid being blocked in the subsequent SDK release process.
 
-We understand that some services may have historical uniform versioning issues that require significant effort to resolve. We provide both one-time and permanent suppression options to unblock PRs while working toward resolution.
+We understand that some services may have historical uniform versioning issues that require significant effort to resolve. We provide one-time suppression options to unblock PRs while working toward resolution.
 
 ### One-Time Suppression
 
@@ -115,20 +115,6 @@ You can add the `Approved-Avocado` label to your PR to bypass this check, but th
 - You have a clear plan and timeline for resolution
 
 **If you are unaware of any ongoing discussions about this issue, please reach out to us immediately!**
-
-### Permanent Suppression
-
-You can add the following suppression to your `readme.md` file to permanently suppress this error, but only if your team has provided a clear ETA and resolution plan:
-
-```yaml
-# Add this suppression block to your readme.md
-suppression:
-  - rule: MULTIPLE_API_VERSION
-    reason: <Brief explanation of why suppression is needed>
-    # Include ETA and resolution plan in the reason
-```
-
-**Note:** If discussions are ongoing and no clear actions have been taken by your team, please use the one-time suppression approach instead.
 
 ## SDK Release Impact
 
