@@ -70,7 +70,7 @@ Let's take Python as an example.
 3. Review Detailed Log Information: expand the log group immediately above the error summary group.
    ![Image](https://github.com/user-attachments/assets/d9ea22f3-bdd1-42a0-9610-c9cd0339b8e5)
 
-## Locating an Automatically Generated SDK Pull Request from Your API Specs
+## Use Pipeline to Create SDK Pull Request from Your API Specs
 
 For detailed instructions, please refer to [Using the SDK Generation Pipelines](https://aka.ms/azsdk/spec-gen-sdk-pipeline-doc).
 
