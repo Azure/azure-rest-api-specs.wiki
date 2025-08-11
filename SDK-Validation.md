@@ -8,7 +8,7 @@
   - [Steps to Download Artifacts](#steps-to-download-artifacts)
 - [How to View the Html Report of `SDK Validation` Checks Result](#how-to-view-the-html-report-of-sdk-validation-checks-result)
 - [How to View the Detailed SDK Generation Errors](#how-to-view-the-detailed-sdk-generation-errors)
-- [Locating an Automatically Generated SDK Pull Request from Your API Specs](#locating-an-automatically-generated-sdk-pull-request-from-your-api-specs)
+- [Use Pipeline to Create SDK Pull Request from Your API Specs](#use-pipeline-to-create-sdk-pull-request-from-your-api-specs)
 - [Common Error Fix Guidance](#common-error-fix-guidance)
  - [Import Resolution Errors](#import-resolution-errors)
    - [Error Pattern: `import-not-found`](#error-pattern-import-not-found)
