@@ -7,6 +7,7 @@
 * [[Summarize Impact]]
 * [[Summarize Checks]]
 * [[Swagger Avocado]]
+* [[Swagger BreakingChanges]]
 * [[Swagger LintDiff]]
 * [[TypeSpec Requirement]]
 * [[TypeSpec Validation]]
