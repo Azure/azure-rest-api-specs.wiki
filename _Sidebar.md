@@ -8,6 +8,7 @@
 * [[Summarize Checks]]
 * [[Swagger Avocado]]
 * [[Swagger LintDiff]]
+* [[TypeSpec Requirement]]
 * [[TypeSpec Validation]]
 
 ## Specs
