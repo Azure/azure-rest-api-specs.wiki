@@ -2,13 +2,15 @@
 
 The `Summarize Impact` check is used to evaluate an incoming changeset on a PR to `azure-rest-api-specs` or `azure-rest-api-specs-pr`. This evaluation examines the code, and bucketizes the "types" of changes that are occurring. It is used so that the `summarize-checks` check can apply the correct labels and evaluate `automated merge requirements` without actually those details itself. Doing it this way creates a security boundary between the change itself and the code that will be executing privileged actions in the specs repo.
 
-Questions that `Summarize Impact` answers are related to
+Questions that `Summarize Impact` answers will be similar to:
 
 > Does this PR add or modify suppressions?
 
 > Does this PR change TypeSpec?
 
 > Does it add a new RP that isn't RPaaS?
+
+And other `about` questions.
 
 ## Troubleshooting details
 
