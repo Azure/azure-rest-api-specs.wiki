@@ -4,6 +4,8 @@
 ## Checks
 * [[SDK Breaking Changes]]
 * [[SDK Validation]]
+* [[Summarize Impact]]
+* [[Summarize Checks]]
 * [[Swagger Avocado]]
 * [[Swagger LintDiff]]
 * [[TypeSpec Validation]]
