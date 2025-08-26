@@ -15,6 +15,7 @@
 ## Specs
 * [[Common Types]]
 * [[Folder Structure]]
+* [[Spec Model]]
 
 ## Engineering System
 * [PR Check Modernization](/Azure/azure-rest-api-specs/issues/32396)
