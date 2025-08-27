@@ -1,5 +1,5 @@
 # Overview
-`spec-model` is a shared component that returns a "model" of a spec folder.  The "model" includes data like the readme.md files, the tags within those readmes, the swagger files within those tags, etc.  This code was recently made more strict, so existing specs that were previously passing checks, may now start seeing errors that must fixed.
+`spec-model` is a shared component that returns a "model" of a spec folder.  The "model" includes data like the readme.md files, the tags within those readmes, the swagger files within those tags, etc.  This code was recently made more strict, so existing specs that were previously passing checks, may now start seeing errors that must be fixed.
 
 # Running Locally
 ```
