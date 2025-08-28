@@ -17,7 +17,7 @@ Prior to June 2025, all specs were using v1.  The [contosowidgetmanager](https:/
 Release Date: June 2025
 
 ### Spec
-[Azure Service Versioning](https://microsoft-my.sharepoint.com/:w:/p/jeffreyr/EVQ3n8VAjgxGknd19qeY_LsBf48ooc71gTiY22U1NNKnPA?wdOrigin=TEAMS-MAGLEV.p2p_ns.rwc&wdExp=TEAMS-TREATMENT&wdhostclicktime=1746513622598&web=1)
+[Azure Service Versioning](../Azure-Service-Versioning-Guideline)
 
 ### Sample
 https://github.com/Azure/azure-rest-api-specs/tree/main/specification/widget
