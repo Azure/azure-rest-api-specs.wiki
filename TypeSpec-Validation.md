@@ -145,16 +145,16 @@ Sub-rule Syntax:
 > Please follow the below steps to configure. If you encounter any issues, please seek help in the <a href="https://teams.microsoft.com/l/channel/19%3A104f00188bb64ef48d1b4d94ccb7a361%40thread.skype/Language%20-%20Go?groupId=3e17dcb0-4257-4a30-b843-77f47f1d4121&tenantId=72f988bf-86f1-41af-91ab-2d7cd011db47" rel="noreferrer noopener" title="https://teams.microsoft.com/l/channel/19%3A104f00188bb64ef48d1b4d94ccb7a361%40thread.skype/Language%20-%20Go?groupId=3e17dcb0-4257-4a30-b843-77f47f1d4121&tenantId=72f988bf-86f1-41af-91ab-2d7cd011db47" target="_blank">go channel</a>
 #### Management Plane
 - [**`@azure-tools/typespec-go.options.service-dir`**](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.Management/tspconfig.yaml#L36)
-  - Allowed values: strings that matches the regex `/^sdk\/resourcemanager\/[^\/]*$/`
-  - example: `sdk/resourcemanager/aaa`
+  - Allowed values: strings that matches the regex `/^(\{output-dir\}\/)?sdk\/resourcemanager\/[^\/]*$/` or `undefined`
+  - example: `{output-dir}/sdk/resourcemanager/contoso`, `undefined`
 
-- [**`@azure-tools/typespec-go.options.package-dir`**](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.Management/tspconfig.yaml#L37)
-  - Allowed values: strings that matches the regex `/^arm[^\/]*$/`
-  - example: `armaaa`
+- [**`@azure-tools/typespec-go.options.emitter-output-dir`**](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.Management/tspconfig.yaml#L37)
+  - Allowed values: strings that matches the regex `/^(\{output-dir\}\/)?(\{service-dir\}\/|sdk\/resourcemanager\/)[^\/]*\/arm.*/`
+  - example: `{service-dir}/armcontoso`
 
 - [**`@azure-tools/typespec-go.options.module`**](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.Management/tspconfig.yaml#L38)
-  - Allowed values: strings that matches the regex `github.com/Azure/azure-sdk-for-go/{service-dir}/{package-dir}`
-  - example: `github.com/Azure/azure-sdk-for-go/{service-dir}/{package-dir}`
+  - Allowed values: strings that matches the regex `/^github.com\/Azure\/azure-sdk-for-go\/.*$/`
+  - example: `github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/contoso/armcontoso`
 
 - [**`@azure-tools/typespec-go.options.generate-samples`**](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.Management/tspconfig.yaml#L41)
   - Allowed values: `true`
@@ -169,13 +169,17 @@ Sub-rule Syntax:
   - Allowed values: `true`
 
 #### Data Plane
-- [**`@azure-tools/typespec-go.options.package-dir`**](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.WidgetManager/tspconfig.yaml#L44)
-  - Allowed values: strings that matches the regex `/^az.*$/`
-  - example: `az1/2/3`
+- [**`@azure-tools/typespec-go.options.emitter-output-dir`**](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.WidgetManager/tspconfig.yaml#L45)
+  - Allowed values: strings that matches the regex `/^(\{output-dir\}\/)?(\{service-dir\}\/|sdk\/).*\/az.*/`
+  - example: `{service-dir}/azmanager`
 
-- [**`@azure-tools/typespec-go.options.module`**](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.WidgetManager/tspconfig.yaml#L42)
-  - Allowed values: strings that matches the regex `/^github.com/Azure/azure-sdk-for-go/.*$/` or `undefined`
-  - example: `github.com/Azure/azure-sdk-for-go/aaa`, `undefined`
+- [**`@azure-tools/typespec-go.options.service-dir`**](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.WidgetManager/tspconfig.yaml#L44)
+  - Allowed values: strings that matches the regex `/^(\{output-dir\}\/)?sdk\/.*$/` or `undefined`
+  - example: `{output-dir}/sdk/contosowidget`, `undefined`
+
+- [**`@azure-tools/typespec-go.options.module`**](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.WidgetManager/tspconfig.yaml#L43)
+  - Allowed values: strings that matches the regex `/^github.com\/Azure\/azure-sdk-for-go\/.*$/`
+  - example: `github.com/Azure/azure-sdk-for-go/sdk/contosowidget/azmanager`
 
 - [**`@azure-tools/typespec-go.options.inject-spans`**](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.WidgetManager/tspconfig.yaml#L47)
   - Allowed values: `true`
