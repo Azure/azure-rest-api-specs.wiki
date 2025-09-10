@@ -153,12 +153,12 @@ Sub-rule Syntax:
   - example: `{service-dir}/armcontoso`
 
 - [**`@azure-tools/typespec-go.options.module`**](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.Management/tspconfig.yaml#L38)
-  - Allowed values: strings that matches the regex `/^github.com\/Azure\/azure-sdk-for-go\/.*$/`
-  - example: `github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/contoso/armcontoso`
+  - Allowed values: strings that matches the regex `/^github.com\/Azure\/azure-sdk-for-go\/.*$/` or `undefined`
+  - example: `github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/contoso/armcontoso`, `undefined`
 
 - [**`@azure-tools/typespec-go.options.containing-module`**](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.Management/tspconfig.yaml#L38)
-  - Allowed values: strings that matches the regex `/^github.com\/Azure\/azure-sdk-for-go\/.*$/`
-  - example: `github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/contoso/armcontoso`
+  - Allowed values: strings that matches the regex `/^github.com\/Azure\/azure-sdk-for-go\/.*$/` or `undefined`
+  - example: `github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/contoso/armcontoso`, `undefined`
 
 - [**`@azure-tools/typespec-go.options.generate-samples`**](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.Management/tspconfig.yaml#L41)
   - Allowed values: `true`
@@ -182,12 +182,12 @@ Sub-rule Syntax:
   - example: `{output-dir}/sdk/contosowidget`, `undefined`
 
 - [**`@azure-tools/typespec-go.options.module`**](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.WidgetManager/tspconfig.yaml#L43)
-  - Allowed values: strings that matches the regex `/^github.com\/Azure\/azure-sdk-for-go\/.*$/`
-  - example: `github.com/Azure/azure-sdk-for-go/sdk/contosowidget/azmanager`
+  - Allowed values: strings that matches the regex `/^github.com\/Azure\/azure-sdk-for-go\/.*$/` or `undefined`
+  - example: `github.com/Azure/azure-sdk-for-go/sdk/contosowidget/azmanager`, `undefined`
 
 - [**`@azure-tools/typespec-go.options.containing-module`**](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.WidgetManager/tspconfig.yaml#L43)
-  - Allowed values: strings that matches the regex `/^github.com\/Azure\/azure-sdk-for-go\/.*$/`
-  - example: `github.com/Azure/azure-sdk-for-go/sdk/contosowidget/azmanager`
+  - Allowed values: strings that matches the regex `/^github.com\/Azure\/azure-sdk-for-go\/.*$/` or `undefined`
+  - example: `github.com/Azure/azure-sdk-for-go/sdk/contosowidget/azmanager`, `undefined`
 
 - [**`@azure-tools/typespec-go.options.inject-spans`**](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.WidgetManager/tspconfig.yaml#L47)
   - Allowed values: `true`
