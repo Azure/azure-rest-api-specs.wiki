@@ -149,7 +149,7 @@ Sub-rule Syntax:
   - example: `{output-dir}/sdk/resourcemanager/contoso`, `undefined`
 
 - [**`@azure-tools/typespec-go.options.emitter-output-dir`**](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.Management/tspconfig.yaml#L37)
-  - Allowed values: strings that matches the regex `/^(\{output-dir\}\/)?(\{service-dir\}\/|sdk\/resourcemanager\/)[^\/]*\/arm.*/`
+  - Allowed values: strings that matches the regex `/^(\{output-dir\}\/)?(\{service-dir\}|sdk\/resourcemanager\/)[^\/]*\/arm.*/`
   - example: `{service-dir}/armcontoso`
 
 - [**`@azure-tools/typespec-go.options.module`**](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.Management/tspconfig.yaml#L38)
@@ -174,7 +174,7 @@ Sub-rule Syntax:
 
 #### Data Plane
 - [**`@azure-tools/typespec-go.options.emitter-output-dir`**](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.WidgetManager/tspconfig.yaml#L45)
-  - Allowed values: strings that matches the regex `/^(\{output-dir\}\/)?(\{service-dir\}\/|sdk\/).*\/az.*/`
+  - Allowed values: strings that matches the regex `/^(\{output-dir\}\/)?(\{service-dir\}|sdk\/).*\/az.*/`
   - example: `{service-dir}/azmanager`
 
 - [**`@azure-tools/typespec-go.options.service-dir`**](https://github.com/Azure/azure-rest-api-specs/blob/main/specification/contosowidgetmanager/Contoso.WidgetManager/tspconfig.yaml#L44)
