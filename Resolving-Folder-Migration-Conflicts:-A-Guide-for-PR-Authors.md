@@ -146,7 +146,7 @@ and add suppression one by one like this
 
       3. Make sure the new change is aligned with folder structure v2  
 
-        There are some cases where the PR is adding a new version in the original location, but the file diff doesn't show as conflict. we should move them into the correct place so that it doesn't break the folder structure v2 as instructions in **Understanding Folder Migration sections** 
+         There are some cases where the PR is adding a new version in the original location, but the file diffs don't show as conflict. we should move them into the correct place so that it doesn't break the folder structure v2 as instructions in **Understanding Folder Migration sections** 
 
       4. clean up the previous folder if exists.
 
