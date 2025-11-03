@@ -98,7 +98,7 @@ We believe this is a false positive: https://github.com/Azure/azure-openapi-vali
 The use of `Record<unknown>` in TypeSpec is discouraged, and there is a TypeSpec lint rule to enforce this.  If you still need to use `Record<unknown>`, the OpenAPI spec generated will cause many LintDiff errors of types `AvoidAdditionalProperties` and `PropertiesTypeObjectNoDefinition`.  You will need to suppress both the TypeSpec violation (in TypeSpec source code) and the LintDiff violations.
 
 ## `ProvisioningStateMustBeReadOnly`
-The root cause is bugs in `azure-openapi-validator` and `oav`:
+The root cause is a limitation in how `azure-openapi-validator` and `oav` handle `$ref` siblings:
 
 - https://github.com/Azure/azure-openapi-validator/issues/637
 - https://github.com/Azure/oav/issues/848
