@@ -272,7 +272,7 @@ If you have any questions regarding folder structure and Azure Service Versionin
 [aka.ms/typespec]: https://aka.ms/typespec
 [API versioning guidelines]: https://github.com/microsoft/api-guidelines/blob/vNext/azure/Guidelines.md#api-versioning
 [AutoRest config `README.md` file]: https://aka.ms/azsdk/autorest
-[glossary]: ./glossary.md
+[glossary]: https://github.com/Azure/azure-rest-api-specs/wiki/Specification-Glossary
 [Resource Provider list]: https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers#match-resource-provider-to-service
 [Specification index]: https://azure.github.io/azure-sdk/releases/latest/all/specs.html
 [uniform versioning guideline]: https://github.com/Azure/azure-rest-api-specs/wiki/Azure-Service-Versioning-Guideline
