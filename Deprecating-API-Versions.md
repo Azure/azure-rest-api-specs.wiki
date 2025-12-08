@@ -13,3 +13,6 @@ Spec owners are encouraged to remove old preview API versions once they are reti
 3. Request approval following the normal process for breaking changes
    - https://aka.ms/brch
    - email azbreakchangereview@microsoft.com
+
+## Example
+* https://github.com/Azure/azure-rest-api-specs/pull/39095
