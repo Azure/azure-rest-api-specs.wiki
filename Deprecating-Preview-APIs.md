@@ -18,7 +18,7 @@ Spec owners are encouraged to remove old preview API versions from the specs rep
 2. PR should fail check `Swagger BreakingChange`, but pass all other checks.
 3. Request approval following the normal process for breaking changes
    - https://aka.ms/brch
-   - email azbreakchangereview@microsoft.com
+   - azbreakchangereview@microsoft.com
 
 ## Example
 * [[widget] Remove resource-manager preview #39095](https://github.com/Azure/azure-rest-api-specs/pull/39095)
