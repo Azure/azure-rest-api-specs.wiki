@@ -1,10 +1,12 @@
-# UNDER CONSTRUCTION
-
-Spec owners are encouraged to remove old preview API versions once they are retired.
+Spec owners are encouraged to remove old preview API versions from the specs repo, once they are retired from the service.
 
 ## Policies
-
-TO DO: Add link to deprecation policies, e.g. "remove preview specs 180 days after stable".
+* General
+  * https://eng.ms/docs/products/azure-developer-experience/retirement/api-retirement
+  * https://aka.ms/cpexretirementsprocess
+* ARM (resource-manager)
+  * https://armwiki.azurewebsites.net/api_contracts/APIDeprecationPolicy.html
+  * _Preview APIs have a life-span of not more than 12 months, after which they must be retired._
 
 ## Process
 1. Open a PR deleting one (or more) previews.  All of:
