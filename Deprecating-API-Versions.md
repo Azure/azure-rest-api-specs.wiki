@@ -1,7 +1,10 @@
 # UNDER CONSTRUCTION
 
-# Old Previews
 Spec owners are encouraged to remove old preview API versions once they are retired.
+
+## Policies
+
+TO DO: Add link to deprecation policies, e.g. "remove preview specs 180 days after stable".
 
 ## Process
 1. Open a PR deleting one (or more) previews.  All of:
