@@ -1,0 +1,15 @@
+# UNDER CONSTRUCTION
+
+# Old Previews
+Spec owners are encouraged to remove old preview API versions once they are retired.
+
+## Process
+1. Open a PR deleting one (or more) previews.  All of:
+  - TypeSpec sources (`*.tsp`)
+  - Example sources (examples closest to `*.tsp` files)
+  - Generated swaggers and examples (`preview/YYYY-MM-DD-preview/**`)
+  - readme.md (remove tags)
+2. PR should fail check `Swagger BreakingChange`, but pass all other checks.
+3. Request approval following the normal process for breaking changes
+   - https://aka.ms/brch
+   - email azbreakchangereview@microsoft.com
