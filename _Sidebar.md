@@ -14,6 +14,7 @@
 
 ## Specs
 * [[Common Types]]
+* [[Deprecating Preview APIs]]
 * [[Folder Structure]]
 * [[Spec Model]]
 
