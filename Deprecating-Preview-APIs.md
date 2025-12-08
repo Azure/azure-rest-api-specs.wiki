@@ -21,4 +21,4 @@ Spec owners are encouraged to remove old preview API versions from the specs rep
    - email azbreakchangereview@microsoft.com
 
 ## Example
-* [[widget] Remove preview #39095](https://github.com/Azure/azure-rest-api-specs/pull/39095)
+* [[widget] Remove resource-manager preview #39095](https://github.com/Azure/azure-rest-api-specs/pull/39095)
