@@ -18,7 +18,7 @@ To ensure you see the same results from TypeSpecValidation in your PR check and 
    1. `git clean -xdf` (may revert any local changes)
    2. `git pull`
    3. `npm ci`
-   4. `npx tsv specification/contosowidgetmanager/Contoso.Management`
+   4. `npx tsv specification/widget/resource-manager/Microsoft.Widget/Widget`
    5. `git status`
    6. If any changes, `git add`, `git commit`, `git push` to update your PR.
 3. If you are still having problems, try cloning your branch to a new folder, or try on another machine.
