@@ -18,6 +18,9 @@
 * [[Folder Structure]]
 * [[Spec Model]]
 
+## Dependencies
+* [[Dependencies]]
+
 ## Meta
 * [[About the Wiki]]
 
