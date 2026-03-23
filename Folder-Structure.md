@@ -7,10 +7,7 @@
 # Overview
 Specifications in this repository must organize their files and folders according to strict guidelines.
 
-On March 23 2026, new specs were required to start with v2.  Root-level suppressions were added for all existing v1 specs in main and RPSaaSMaster.
-
-- https://github.com/Azure/azure-rest-api-specs/pull/39549
-- https://github.com/Azure/azure-rest-api-specs-pr/pull/27531
+On March 23 2026, new specs were required to start with v2.  Root-level suppressions were added for all existing v1 specs in main and RPSaaSMaster [#39549](https://github.com/Azure/azure-rest-api-specs/pull/39549) [#27531](https://github.com/Azure/azure-rest-api-specs-pr/pull/27531).
 
 In June 2025, the guidelines were updated to version 2.  New specs were encouraged to start with v2, and existing specs were encouraged to convert to v2 when convenient.  The [widget](https://github.com/Azure/azure-rest-api-specs/tree/main/specification/widget) sample uses v2.
 
