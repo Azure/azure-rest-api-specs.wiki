@@ -7,7 +7,9 @@
 # Overview
 Specifications in this repository must organize their files and folders according to strict guidelines.
 
-In June 2025, the guidelines were updated to version 2.  New specs are required to start with v2, and existing specs are encouraged to convert to v2 when convenient.  The [widget](https://github.com/Azure/azure-rest-api-specs/tree/main/specification/widget) sample uses v2.
+On March 23 2026, new specs were required to start with v2.  Root-level suppressions were added for all existing v1 specs in main and RPSaaSMaster.
+
+In June 2025, the guidelines were updated to version 2.  New specs were encouraged to start with v2, and existing specs were encouraged to convert to v2 when convenient.  The [widget](https://github.com/Azure/azure-rest-api-specs/tree/main/specification/widget) sample uses v2.
 
 Prior to June 2025, all specs were using v1.  The [contosowidgetmanager](https://github.com/Azure/azure-rest-api-specs/tree/main/specification/contosowidgetmanager) sample uses v1.
 
