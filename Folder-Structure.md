@@ -20,6 +20,7 @@ Release Date: June 2025
 
 ### Spec
 [Azure Service Versioning](Azure-Service-Versioning-Guideline)
+[Folder Structure Guideline](https://aka.ms/azsdk/spec-dirs)
 
 ### Sample
 https://github.com/Azure/azure-rest-api-specs/tree/main/specification/widget
@@ -29,8 +30,6 @@ https://github.com/Azure/azure-rest-api-specs/tree/main/specification/widget
 When migrating an existing service that has documentation on learn.microsoft.com to Folder Structure v2, `readme.md` files used for docs may be affected. If the location of such `readme.md` files do change, visit https://aka.ms/publish-on-docs/reference and click the **Onboard reference content** link. In the issue, note that the location of the `readme.md` file has changed and onboarding information may need to be updated.
 
 ## Version 1
-### Spec
-https://github.com/Azure/azure-rest-api-specs/blob/main/documentation/typespec-structure-guidelines.md
 
 ### Sample
 https://github.com/Azure/azure-rest-api-specs/tree/main/specification/contosowidgetmanager
