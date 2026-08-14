@@ -103,15 +103,7 @@ Whenever possible, add only one API version in each pull request. This keeps API
 
 If adding multiple API versions in the same pull request is more convenient, temporarily pin every language emitter in `tspconfig.yaml` to the **older API version introduced by the pull request**. This ensures that the SDKs are generated from and released for the older API version first instead of automatically selecting the newer version.
 
-For example, if a pull request introduces `2026-09-01` and the newer `2026-09-02-preview` API version, configure the C# management-plane emitter to target the older `2026-09-01` version as follows:
-
-```yaml
-options:
-  "@azure-typespec/http-client-csharp-mgmt":
-    api-version: "2026-09-01"
-```
-
-For a management-plane SDK, add the same `api-version` setting to all five language emitters: C#, Java, JavaScript/TypeScript, Python, and Go.
+For example, suppose a management-plane pull request introduces both `2026-09-01` and the newer `2026-09-02-preview` API version. To target the older `2026-09-01` version, add the same `api-version` setting to all five management-plane language emitters: C#, Java, JavaScript/TypeScript, Python, and Go.
 
 ```yaml
 options:
