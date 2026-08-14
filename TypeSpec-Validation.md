@@ -3,6 +3,7 @@
 - [Examples Source and Destination](#examples-source-and-destination)
 - [Validation Rule Suppression](#validation-rule-suppression)
 - [Rules](#rules)
+  - [MultipleNewApiVersions](#multiplenewapiversions)
   - [SdkTspConfigValidation](#SdkTspConfigValidation)
     - [JavaScript](#JavaScript-Sub-Rules)
     - [Python](#Python-Sub-Rules)
@@ -90,6 +91,50 @@ Sub-rule Syntax:
 ```
 
 # Rules
+## MultipleNewApiVersions
+
+The `MultipleNewApiVersions` rule detects when a TypeSpec project introduces more than one API version in the same pull request. Adding multiple API versions at once makes it ambiguous which API version should be used to generate and release the SDKs.
+
+### Recommended approach: one API version per pull request
+
+Whenever possible, add only one API version in each pull request. This keeps API review, SDK generation, and release-plan automation focused on a single version and avoids temporary emitter configuration.
+
+### Adding multiple API versions in one pull request
+
+If adding multiple API versions in the same pull request is more convenient, temporarily pin every language emitter in `tspconfig.yaml` to the **older API version introduced by the pull request**. This ensures that the SDKs are generated from and released for the older API version first instead of automatically selecting the newer version.
+
+For example, if a pull request introduces `2026-09-01` and the newer `2026-09-02-preview` API version, configure the C# management-plane emitter to target the older `2026-09-01` version as follows:
+
+```yaml
+options:
+  "@azure-typespec/http-client-csharp-mgmt":
+    api-version: "2026-09-01"
+```
+
+For a management-plane SDK, add the same `api-version` setting to all five language emitters: C#, Java, JavaScript/TypeScript, Python, and Go.
+
+```yaml
+options:
+  "@azure-tools/typespec-python":
+    api-version: "2026-09-01"
+  "@azure-tools/typespec-java":
+    api-version: "2026-09-01"
+  "@azure-tools/typespec-ts":
+    api-version: "2026-09-01"
+  "@azure-tools/typespec-go":
+    api-version: "2026-09-01"
+  "@azure-typespec/http-client-csharp-mgmt":
+    api-version: "2026-09-01"
+```
+
+Keep each emitter's other existing options unchanged; only add or update `api-version` under the corresponding emitter block.
+
+### Releasing the newer API version
+
+After the pull request containing both API versions is merged and the SDKs for the older API version have been generated and released, create a follow-up pull request that removes the temporary `api-version` settings from all five language emitters. Removing the pins allows the SDKs to be generated from and released for the newer API version.
+
+Do not remove the settings in the original pull request. The two-step workflow is required to generate and release the SDKs for the older API version before moving to the newer API version.
+
 ## SdkTspConfigValidation
 ### Parameters
 - **`parameters.default.service-dir`**
