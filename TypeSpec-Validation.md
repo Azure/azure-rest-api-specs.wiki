@@ -4,6 +4,8 @@
 - [Validation Rule Suppression](#validation-rule-suppression)
 - [Rules](#rules)
   - [MultipleNewApiVersions](#multiplenewapiversions)
+  - [StaleApiVersionPin](#staleapiversionpin)
+  - [Behavior shared by the API-version rules](#behavior-shared-by-the-api-version-rules)
   - [SdkTspConfigValidation](#SdkTspConfigValidation)
     - [JavaScript](#JavaScript-Sub-Rules)
     - [Python](#Python-Sub-Rules)
@@ -41,7 +43,23 @@ If you are changing examples, you must **first** change the copy under your Type
 
 You can suppress specific validation rules within `TypeSpecValidation` by creating or modifying a `suppressions.yaml` file in the root directory of your service specification.
 
-> **Note:** Currently, only the `SdkTspConfigValidation` rule supports suppression.
+> **Note:** The `SdkTspConfigValidation` rule supports both whole-rule and sub-rule suppression. The
+> `MultipleNewApiVersions` and `StaleApiVersionPin` rules support whole-rule suppression only.
+
+## Suppressing the API-version Rules
+
+`MultipleNewApiVersions` and `StaleApiVersionPin` are suppressed independently, so silencing one
+leaves the other enforced:
+
+```yaml
+- tool: TypeSpecValidation
+  paths:
+    # Path to the TypeSpec project folder the suppression applies to
+    - /path/to/typespec/project
+  rules:
+    - StaleApiVersionPin
+  reason: the-reason-you-want-to-suppress # Explain why this suppression is necessary
+```
 
 ## Suppressing SdkTspConfigValidation Rules
 
@@ -93,7 +111,7 @@ Sub-rule Syntax:
 # Rules
 ## MultipleNewApiVersions
 
-The `MultipleNewApiVersions` rule detects when a TypeSpec project introduces more than one API version in the same pull request. Adding multiple API versions at once makes it ambiguous which API version should be used to generate and release the SDKs.
+The `MultipleNewApiVersions` rule fails when a pull request adds **more than one** TypeSpec API version and the SDK language emitters do not all target the oldest newly added version. Adding multiple API versions at once makes it ambiguous which API version should be used to generate and release the SDKs.
 
 ### Recommended approach: one API version per pull request
 
@@ -126,6 +144,49 @@ Keep each emitter's other existing options unchanged; only add or update `api-ve
 After the pull request containing both API versions is merged and the SDKs for the older API version have been generated and released, create a follow-up pull request that removes the temporary `api-version` settings from all five language emitters. Removing the pins allows the SDKs to be generated from and released for the newer API version.
 
 Do not remove the settings in the original pull request. The two-step workflow is required to generate and release the SDKs for the older API version before moving to the newer API version.
+
+## StaleApiVersionPin
+
+The `StaleApiVersionPin` rule fails when a pull request adds **exactly one** TypeSpec API version while an SDK language emitter is still pinned to an older `api-version` in `tspconfig.yaml`. The pin would cause the SDKs to be generated from the outdated version instead of the version the pull request adds.
+
+This usually means a temporary pin from an earlier multi-version pull request was never removed. Delete the `api-version` setting from each emitter listed in the error so the SDKs are generated from the newly added version:
+
+```yaml
+options:
+  "@azure-tools/typespec-python":
+    # Remove the stale pin below; keep the emitter's other options unchanged.
+    api-version: "2026-09-01"
+```
+
+An emitter with no `api-version` setting never triggers this rule, because it already targets the latest version.
+
+## Behavior shared by the API-version rules
+
+Both rules compare `service.yaml` between the pull request's base and head commits to find newly added `source: typespec` versions, then read each emitter's resolved `apiVersion` from `typespec-metadata.json`. Because the rules apply to different version counts, only one of them can report a problem in any given pull request.
+
+They currently evaluate the five management-plane SDK emitters listed above. Both are skipped when:
+
+- The project configures no SDK language emitters.
+- The project is a multiple-service project, because the metadata emitter reports `multiple-versions` for every language emitter instead of the API version each emitter is configured with.
+- The pull request adds no new TypeSpec API version.
+
+### Running the rules locally
+
+The rules only run when the caller supplies the two commits to compare, so `npx tsv <folder>` on its own skips them. The pull request check and `TypeSpec-Validation.ps1` always supply them.
+
+They compare `service.yaml` between those commits, so they only see **committed** changes. If a new API version is still uncommitted, the rules report that no new API versions were added.
+
+To run them locally, pass the commitishes in the context argument, substituting the commit SHA of `main` and of your local branch:
+
+```
+npx tsv specification/contosowidgetmanager/Contoso.Management '{"baseCommitish":"{commitShaOfMain}","headCommitish":"{headShaOfLocalBranch}"}'
+```
+
+The validation script accepts the same commitishes and forwards them to the rules:
+
+```
+./eng/scripts/TypeSpec-Validation.ps1 -BaseCommitish main -HeadCommitish HEAD
+```
 
 ## SdkTspConfigValidation
 ### Parameters
