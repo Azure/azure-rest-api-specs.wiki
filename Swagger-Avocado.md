@@ -17,10 +17,12 @@ Package: https://www.npmjs.com/package/@azure/avocado
 https://github.com/Azure/avocado?tab=readme-ov-file#how-to-solve-errors
 
 # Running Locally
-```
+Complete the Node.js and pnpm setup in [[Contributing]] first, then change to the repository root and run:
+
+```sh
 $ cd azure-rest-api-specs
-$ npm ci
-$ npx avocado --excludePaths common-types -d specification/contosowidgetmanager
+$ pnpm ci
+$ pnpm avocado --excludePaths common-types -d specification/contosowidgetmanager
 ```
 
 # Known Issues

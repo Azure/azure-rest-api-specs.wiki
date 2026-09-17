@@ -14,14 +14,16 @@
     - [.Net](#Net-Sub-Rules)
 
 # Running Locally
+Complete the Node.js and pnpm setup in [[Contributing]] first. Run the following commands from the **repository root**.
+
 To ensure you see the same results from TypeSpecValidation in your PR check and `tsv` on your local machine:
 
 1. Merge latest from parent (e.g. `main` or `RPSaaSMaster`) to your PR branch
 2. Run locally
    1. `git clean -xdf` (may revert any local changes)
    2. `git pull`
-   3. `npm ci`
-   4. `npx tsv specification/widget/resource-manager/Microsoft.Widget/Widget`
+   3. `pnpm ci`
+   4. `pnpm tsv specification/contosowidgetmanager/Contoso.Management`
    5. `git status`
    6. If any changes, `git add`, `git commit`, `git push` to update your PR.
 3. If you are still having problems, try cloning your branch to a new folder, or try on another machine.
@@ -37,7 +39,7 @@ The **source** of examples is under your TypeSpec source code folder, and the **
 * destination
   * https://github.com/Azure/azure-rest-api-specs/tree/main/specification/contosowidgetmanager/resource-manager/Microsoft.Contoso/preview/2021-10-01-preview/examples
 
-If you are changing examples, you must **first** change the copy under your TypeSpec folder, and then run `tsp compile` (or `tsv` which calls `compile`) to update the copies in your Swagger folder.
+If you are changing examples, you must **first** change the copy under your TypeSpec folder, and then run `pnpm tsp compile .` from that folder (or `pnpm tsv <folder>` from the repository root, which calls `compile`) to update the copies in your Swagger folder.
 
 # Validation Rule Suppression
 
@@ -172,14 +174,14 @@ They currently evaluate the five management-plane SDK emitters listed above. Bot
 
 ### Running the rules locally
 
-The rules only run when the caller supplies the two commits to compare, so `npx tsv <folder>` on its own skips them. The pull request check and `TypeSpec-Validation.ps1` always supply them.
+The rules only run when the caller supplies the two commits to compare, so `pnpm tsv <folder>` on its own skips them. The pull request check and `TypeSpec-Validation.ps1` always supply them.
 
 They compare `service.yaml` between those commits, so they only see **committed** changes. If a new API version is still uncommitted, the rules report that no new API versions were added.
 
-To run them locally, pass the commitishes in the context argument, substituting the commit SHA of `main` and of your local branch:
+To run them locally from the repository root, pass the commitishes in the context argument, substituting the commit SHA of `main` and of your local branch:
 
-```
-npx tsv specification/contosowidgetmanager/Contoso.Management '{"baseCommitish":"{commitShaOfMain}","headCommitish":"{headShaOfLocalBranch}"}'
+```sh
+pnpm tsv specification/contosowidgetmanager/Contoso.Management '{"baseCommitish":"{commitShaOfMain}","headCommitish":"{headShaOfLocalBranch}"}'
 ```
 
 The validation script accepts the same commitishes and forwards them to the rules:

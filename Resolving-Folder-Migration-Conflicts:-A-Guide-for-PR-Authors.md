@@ -157,19 +157,18 @@ and add suppression one by one like this
 
 ### After Resolution
 
-Make sure to compile the TypeSpec project so that the TypeSpec Validation could pass.
+Complete the Node.js and pnpm setup in [[Contributing]], then validate and compile the TypeSpec project. See [[TypeSpec-Validation]] for validation details, including how to supply commit context for the API-version rules.
 
-1. **Comprehensive validation**:
+1. **Validate the affected service**:
    ```bash
-   # Run full validation suite
-   npm ci
-   npm run lint
-   npm run validate
+   # Install dependencies and validate your service from the repository root
+   pnpm ci
+   pnpm tsv specification/app/data-plane/DynamicSessions
    
    # Test TypeSpec compilation for your service
    cd specification/app/data-plane/DynamicSessions/
-   npx tsp compile .
-   npx tsp compile . --emit @azure-tools/typespec-autorest
+   pnpm tsp compile .
+   pnpm tsp compile . --emit @azure-tools/typespec-autorest
    
    # Verify generated files match expectations by checking if there's any diff with the OpenAPI json files.
    ```
