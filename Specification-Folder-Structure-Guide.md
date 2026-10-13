@@ -9,6 +9,7 @@ https://marketplace.visualstudio.com/items?itemName=yzhang.markdown-all-in-one
 - [`specification` directory structure](#specification-directory-structure)
   - [Key concepts and terminology](#key-concepts-and-terminology)
   - [Overview of the folder structure](#overview-of-the-folder-structure)
+    - [Service-scoped spell-check configuration](#service-scoped-spell-check-configuration)
     - [ARM services: `resource-manager/<RPNS>` folder](#arm-services-resource-managerrpns-folder)
     - [Data-plane services: `data-plane` folders](#data-plane-services-data-planeservice-folders)
   - [Service folder structure](#service-folder-structure)
@@ -63,6 +64,14 @@ Each organization folder contains up to two main directories:
 **Important notes:**
 - Organizations may have only ARM services, only data-plane services, or both
 - The presence of both directories is not mandatory - it depends on the services offered by the organization
+
+### Service-scoped spell-check configuration
+
+For valid terms used only by one service or specification subtree, prefer adding or updating a `cspell.yaml` in the relevant folder under `specification/` instead of editing the protected repository-root `cspell.yaml`. This applies to service-specific terms in TypeSpec, OpenAPI, examples, and related files. A folder-scoped configuration keeps spelling exceptions local and avoids affecting unrelated services.
+
+Before creating the file, look for existing `cspell.yaml` files under `specification/` and follow the established placement, imports, and word-list patterns.
+
+Do not assume the shared root configuration should be changed for a service-local term. Only consider a root configuration change when the need is truly repository-wide and the applicable workflow permits it.
 
 ### ARM services: `resource-manager/<RPNS>` folder
 
