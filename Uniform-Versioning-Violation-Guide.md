@@ -114,6 +114,14 @@ You can add the `Approved-Avocado` label to your PR to bypass this check, but th
 - There is an ongoing discussion about resolving the uniform versioning issue within your service
 - You have a clear plan and timeline for resolution
 
+When requesting the `Approved-Avocado` label, document the following in the PR:
+
+- Why the uniform versioning violation exists for the affected specification or tag
+- The planned long-term structural or versioning fix
+- The expected ETA or milestone for completing the fix
+
+This label is a temporary, one-time unblock for the current PR and does not replace correcting the underlying specification structure.
+
 **If you are unaware of any ongoing discussions about this issue, please reach out to us immediately!**
 
 ## SDK Release Impact
