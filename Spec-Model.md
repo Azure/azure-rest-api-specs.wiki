@@ -38,3 +38,15 @@ Error: Multiple input-file definitions for tag package-preview-2024-01 in
 ```
 
 Any errors from spec-model are fatal, and must be fixed before proceeding.  There are no exceptions or suppressions.
+
+### Missing Swagger files
+
+For `SpecModelError` failures where a Swagger file is missing from `specModel`, check whether the file is included by the selected README tag. A file can exist in the repository but still be excluded from `specModel` if it is not listed in the tag's `input-file` section and is not referenced by another included Swagger file.
+
+If the README tag and Swagger files are out of sync, update the tag's `input-file` entries or the Swagger `$ref`s so the file is included.
+
+### Invalid `input-file` entries
+
+For LintDiff or Swagger Avocado type errors involving file-path operations, such as `swaggerPath.includes is not a function` or `f.replace is not a function`, check whether `input-file` contains invalid entries. `input-file` should contain only Swagger file paths in the expected structure, not configuration objects such as `suppress`.
+
+Move suppression settings outside `input-file`, in their proper configuration location.
